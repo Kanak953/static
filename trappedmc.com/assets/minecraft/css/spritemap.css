@@ -1,0 +1,7995 @@
+.mcsprite-missing_texture {
+  background-position: 0 0;
+}
+
+.mcsprite-acacia_boat {
+  background-position: -32px 0;
+}
+
+.mcsprite-acacia_boat_with_chest {
+  background-position: -64px 0;
+}
+
+.mcsprite-acacia_button {
+  background-position: -96px 0;
+}
+
+.mcsprite-acacia_door {
+  background-position: -128px 0;
+}
+
+.mcsprite-acacia_fence {
+  background-position: -160px 0;
+}
+
+.mcsprite-acacia_fence_gate {
+  background-position: -192px 0;
+}
+
+.mcsprite-acacia_hanging_sign {
+  background-position: -224px 0;
+}
+
+.mcsprite-acacia_leaves {
+  background-position: -256px 0;
+}
+
+.mcsprite-acacia_log {
+  background-position: -288px 0;
+}
+
+.mcsprite-acacia_planks {
+  background-position: -320px 0;
+}
+
+.mcsprite-acacia_pressure_plate {
+  background-position: -352px 0;
+}
+
+.mcsprite-acacia_sapling {
+  background-position: -384px 0;
+}
+
+.mcsprite-acacia_sign {
+  background-position: -416px 0;
+}
+
+.mcsprite-acacia_slab {
+  background-position: -448px 0;
+}
+
+.mcsprite-acacia_stairs {
+  background-position: -480px 0;
+}
+
+.mcsprite-acacia_trapdoor {
+  background-position: -512px 0;
+}
+
+.mcsprite-acacia_wood {
+  background-position: -544px 0;
+}
+
+.mcsprite-activator_rail {
+  background-position: -576px 0;
+}
+
+.mcsprite-adult_carrots {
+  background-position: -608px 0;
+}
+
+.mcsprite-adult_nether_warts {
+  background-position: -640px 0;
+}
+
+.mcsprite-adult_potatoes {
+  background-position: -672px 0;
+}
+
+.mcsprite-adult_wheat_crops {
+  background-position: -704px 0;
+}
+
+.mcsprite-air {
+  background-position: -736px 0;
+}
+
+.mcsprite-allay_spawn_egg {
+  background-position: -768px 0;
+}
+
+.mcsprite-allium {
+  background-position: -800px 0;
+}
+
+.mcsprite-amethyst_cluster {
+  background-position: -832px 0;
+}
+
+.mcsprite-amethyst_shard {
+  background-position: -864px 0;
+}
+
+.mcsprite-amethyst_trim_chainmail_boots {
+  background-position: -896px 0;
+}
+
+.mcsprite-amethyst_trim_chainmail_chestplate {
+  background-position: -928px 0;
+}
+
+.mcsprite-amethyst_trim_chainmail_helmet {
+  background-position: -960px 0;
+}
+
+.mcsprite-amethyst_trim_chainmail_leggings {
+  background-position: -992px 0;
+}
+
+.mcsprite-amethyst_trim_diamond_boots {
+  background-position: -1024px 0;
+}
+
+.mcsprite-amethyst_trim_diamond_chestplate {
+  background-position: -1056px 0;
+}
+
+.mcsprite-amethyst_trim_diamond_helmet {
+  background-position: -1088px 0;
+}
+
+.mcsprite-amethyst_trim_diamond_leggings {
+  background-position: -1120px 0;
+}
+
+.mcsprite-amethyst_trim_golden_boots {
+  background-position: -1152px 0;
+}
+
+.mcsprite-amethyst_trim_golden_chestplate {
+  background-position: -1184px 0;
+}
+
+.mcsprite-amethyst_trim_golden_helmet {
+  background-position: -1216px 0;
+}
+
+.mcsprite-amethyst_trim_golden_leggings {
+  background-position: -1248px 0;
+}
+
+.mcsprite-amethyst_trim_iron_boots {
+  background-position: -1280px 0;
+}
+
+.mcsprite-amethyst_trim_iron_chestplate {
+  background-position: -1312px 0;
+}
+
+.mcsprite-amethyst_trim_iron_helmet {
+  background-position: -1344px 0;
+}
+
+.mcsprite-amethyst_trim_iron_leggings {
+  background-position: -1376px 0;
+}
+
+.mcsprite-amethyst_trim_leather_boots {
+  background-position: -1408px 0;
+}
+
+.mcsprite-amethyst_trim_leather_cap {
+  background-position: -1440px 0;
+}
+
+.mcsprite-amethyst_trim_leather_pants {
+  background-position: 0 -32px;
+}
+
+.mcsprite-amethyst_trim_leather_tunic {
+  background-position: -32px -32px;
+}
+
+.mcsprite-amethyst_trim_netherite_boots {
+  background-position: -64px -32px;
+}
+
+.mcsprite-amethyst_trim_netherite_chestplate {
+  background-position: -96px -32px;
+}
+
+.mcsprite-amethyst_trim_netherite_helmet {
+  background-position: -128px -32px;
+}
+
+.mcsprite-amethyst_trim_netherite_leggings {
+  background-position: -160px -32px;
+}
+
+.mcsprite-amethyst_trim_turtle_shell {
+  background-position: -192px -32px;
+}
+
+.mcsprite-ancient_debris {
+  background-position: -224px -32px;
+}
+
+.mcsprite-andesite {
+  background-position: -256px -32px;
+}
+
+.mcsprite-andesite_slab {
+  background-position: -288px -32px;
+}
+
+.mcsprite-andesite_stairs {
+  background-position: -320px -32px;
+}
+
+.mcsprite-andesite_wall {
+  background-position: -352px -32px;
+}
+
+.mcsprite-angler_pottery_sherd {
+  background-position: -384px -32px;
+}
+
+.mcsprite-anvil {
+  background-position: -416px -32px;
+}
+
+.mcsprite-apple {
+  background-position: -448px -32px;
+}
+
+.mcsprite-archer_pottery_sherd {
+  background-position: -480px -32px;
+}
+
+.mcsprite-armadillo_scute {
+  background-position: -512px -32px;
+}
+
+.mcsprite-armadillo_spawn_egg {
+  background-position: -544px -32px;
+}
+
+.mcsprite-armor_stand {
+  background-position: -576px -32px;
+}
+
+.mcsprite-arms_up_pottery_sherd {
+  background-position: -608px -32px;
+}
+
+.mcsprite-arrow {
+  background-position: -640px -32px;
+}
+
+.mcsprite-arrow_loaded_crossbow {
+  background-position: -672px -32px;
+}
+
+.mcsprite-arrow_of_decay {
+  background-position: -704px -32px;
+}
+
+.mcsprite-arrow_of_fire_resistance {
+  background-position: -736px -32px;
+}
+
+.mcsprite-arrow_of_harming {
+  background-position: -768px -32px;
+}
+
+.mcsprite-arrow_of_healing {
+  background-position: -800px -32px;
+}
+
+.mcsprite-arrow_of_invisibility {
+  background-position: -832px -32px;
+}
+
+.mcsprite-arrow_of_leaping {
+  background-position: -864px -32px;
+}
+
+.mcsprite-arrow_of_luck {
+  background-position: -896px -32px;
+}
+
+.mcsprite-arrow_of_night_vision {
+  background-position: -928px -32px;
+}
+
+.mcsprite-arrow_of_poison {
+  background-position: -960px -32px;
+}
+
+.mcsprite-arrow_of_regeneration {
+  background-position: -992px -32px;
+}
+
+.mcsprite-arrow_of_slow_falling {
+  background-position: -1024px -32px;
+}
+
+.mcsprite-arrow_of_slowness {
+  background-position: -1056px -32px;
+}
+
+.mcsprite-arrow_of_splashing {
+  background-position: -1088px -32px;
+}
+
+.mcsprite-arrow_of_strength {
+  background-position: -1120px -32px;
+}
+
+.mcsprite-arrow_of_swiftness {
+  background-position: -1152px -32px;
+}
+
+.mcsprite-arrow_of_the_turtle_master {
+  background-position: -1184px -32px;
+}
+
+.mcsprite-arrow_of_water_breathing {
+  background-position: -1216px -32px;
+}
+
+.mcsprite-arrow_of_weakness {
+  background-position: -1248px -32px;
+}
+
+.mcsprite-axolotl_spawn_egg {
+  background-position: -1280px -32px;
+}
+
+.mcsprite-azalea {
+  background-position: -1312px -32px;
+}
+
+.mcsprite-azalea_leaves {
+  background-position: -1344px -32px;
+}
+
+.mcsprite-azure_bluet {
+  background-position: -1376px -32px;
+}
+
+.mcsprite-baked_potato {
+  background-position: -1408px -32px;
+}
+
+.mcsprite-bamboo {
+  background-position: -1440px -32px;
+}
+
+.mcsprite-bamboo_button {
+  background-position: 0 -64px;
+}
+
+.mcsprite-bamboo_door {
+  background-position: -32px -64px;
+}
+
+.mcsprite-bamboo_fence {
+  background-position: -64px -64px;
+}
+
+.mcsprite-bamboo_fence_gate {
+  background-position: -96px -64px;
+}
+
+.mcsprite-bamboo_hanging_sign {
+  background-position: -128px -64px;
+}
+
+.mcsprite-bamboo_mosaic {
+  background-position: -160px -64px;
+}
+
+.mcsprite-bamboo_mosaic_slab {
+  background-position: -192px -64px;
+}
+
+.mcsprite-bamboo_mosaic_stairs {
+  background-position: -224px -64px;
+}
+
+.mcsprite-bamboo_planks {
+  background-position: -256px -64px;
+}
+
+.mcsprite-bamboo_pressure_plate {
+  background-position: -288px -64px;
+}
+
+.mcsprite-bamboo_raft {
+  background-position: -320px -64px;
+}
+
+.mcsprite-bamboo_raft_with_chest {
+  background-position: -352px -64px;
+}
+
+.mcsprite-bamboo_sign {
+  background-position: -384px -64px;
+}
+
+.mcsprite-bamboo_slab {
+  background-position: -416px -64px;
+}
+
+.mcsprite-bamboo_stairs {
+  background-position: -448px -64px;
+}
+
+.mcsprite-bamboo_trapdoor {
+  background-position: -480px -64px;
+}
+
+.mcsprite-banner_pattern {
+  background-position: -512px -64px;
+}
+
+.mcsprite-barrel {
+  background-position: -544px -64px;
+}
+
+.mcsprite-barrier {
+  background-position: -576px -64px;
+}
+
+.mcsprite-basalt {
+  background-position: -608px -64px;
+}
+
+.mcsprite-bat_spawn_egg {
+  background-position: -640px -64px;
+}
+
+.mcsprite-beacon {
+  background-position: -672px -64px;
+}
+
+.mcsprite-bedrock {
+  background-position: -704px -64px;
+}
+
+.mcsprite-bee_nest {
+  background-position: -736px -64px;
+}
+
+.mcsprite-bee_spawn_egg {
+  background-position: -768px -64px;
+}
+
+.mcsprite-beehive {
+  background-position: -800px -64px;
+}
+
+.mcsprite-beetroot {
+  background-position: -832px -64px;
+}
+
+.mcsprite-beetroot_seeds {
+  background-position: -864px -64px;
+}
+
+.mcsprite-beetroot_soup {
+  background-position: -896px -64px;
+}
+
+.mcsprite-beetroots {
+  background-position: -928px -64px;
+}
+
+.mcsprite-bell {
+  background-position: -960px -64px;
+}
+
+.mcsprite-big_dripleaf {
+  background-position: -992px -64px;
+}
+
+.mcsprite-birch_boat {
+  background-position: -1024px -64px;
+}
+
+.mcsprite-birch_boat_with_chest {
+  background-position: -1056px -64px;
+}
+
+.mcsprite-birch_button {
+  background-position: -1088px -64px;
+}
+
+.mcsprite-birch_door {
+  background-position: -1120px -64px;
+}
+
+.mcsprite-birch_fence {
+  background-position: -1152px -64px;
+}
+
+.mcsprite-birch_fence_gate {
+  background-position: -1184px -64px;
+}
+
+.mcsprite-birch_hanging_sign {
+  background-position: -1216px -64px;
+}
+
+.mcsprite-birch_leaves {
+  background-position: -1248px -64px;
+}
+
+.mcsprite-birch_log {
+  background-position: -1280px -64px;
+}
+
+.mcsprite-birch_planks {
+  background-position: -1312px -64px;
+}
+
+.mcsprite-birch_pressure_plate {
+  background-position: -1344px -64px;
+}
+
+.mcsprite-birch_sapling {
+  background-position: -1376px -64px;
+}
+
+.mcsprite-birch_sign {
+  background-position: -1408px -64px;
+}
+
+.mcsprite-birch_slab {
+  background-position: -1440px -64px;
+}
+
+.mcsprite-birch_stairs {
+  background-position: 0 -96px;
+}
+
+.mcsprite-birch_stairs_left {
+  background-position: -32px -96px;
+}
+
+.mcsprite-birch_trapdoor {
+  background-position: -64px -96px;
+}
+
+.mcsprite-birch_wood {
+  background-position: -96px -96px;
+}
+
+.mcsprite-black_banner {
+  background-position: -128px -96px;
+}
+
+.mcsprite-black_bed {
+  background-position: -160px -96px;
+}
+
+.mcsprite-black_candle {
+  background-position: -192px -96px;
+}
+
+.mcsprite-black_carpet {
+  background-position: -224px -96px;
+}
+
+.mcsprite-black_concrete {
+  background-position: -256px -96px;
+}
+
+.mcsprite-black_concrete_powder {
+  background-position: -288px -96px;
+}
+
+.mcsprite-black_dye {
+  background-position: -320px -96px;
+}
+
+.mcsprite-black_firework_star {
+  background-position: -352px -96px;
+}
+
+.mcsprite-black_glazed_terracotta {
+  background-position: -384px -96px;
+}
+
+.mcsprite-black_shield {
+  background-position: -416px -96px;
+}
+
+.mcsprite-black_shulker_box {
+  background-position: -448px -96px;
+}
+
+.mcsprite-black_stained_glass {
+  background-position: -480px -96px;
+}
+
+.mcsprite-black_stained_glass_pane {
+  background-position: -512px -96px;
+}
+
+.mcsprite-black_terracotta {
+  background-position: -544px -96px;
+}
+
+.mcsprite-black_tinted_glass {
+  background-position: -576px -96px;
+}
+
+.mcsprite-black_tinted_glass_pane {
+  background-position: -608px -96px;
+}
+
+.mcsprite-black_wood_planks {
+  background-position: -640px -96px;
+}
+
+.mcsprite-black_wool {
+  background-position: -672px -96px;
+}
+
+.mcsprite-blackstone {
+  background-position: -704px -96px;
+}
+
+.mcsprite-blackstone_slab {
+  background-position: -736px -96px;
+}
+
+.mcsprite-blackstone_stairs {
+  background-position: -768px -96px;
+}
+
+.mcsprite-blackstone_wall {
+  background-position: -800px -96px;
+}
+
+.mcsprite-blade_pottery_sherd {
+  background-position: -832px -96px;
+}
+
+.mcsprite-blank_spawn_egg {
+  background-position: -864px -96px;
+}
+
+.mcsprite-blast_furnace {
+  background-position: -896px -96px;
+}
+
+.mcsprite-blaze_powder {
+  background-position: -928px -96px;
+}
+
+.mcsprite-blaze_rod {
+  background-position: -960px -96px;
+}
+
+.mcsprite-blaze_spawn_egg {
+  background-position: -992px -96px;
+}
+
+.mcsprite-block_of_amethyst {
+  background-position: -1024px -96px;
+}
+
+.mcsprite-block_of_bamboo {
+  background-position: -1056px -96px;
+}
+
+.mcsprite-block_of_coal {
+  background-position: -1088px -96px;
+}
+
+.mcsprite-block_of_copper {
+  background-position: -1120px -96px;
+}
+
+.mcsprite-block_of_diamond {
+  background-position: -1152px -96px;
+}
+
+.mcsprite-block_of_emerald {
+  background-position: -1184px -96px;
+}
+
+.mcsprite-block_of_gold {
+  background-position: -1216px -96px;
+}
+
+.mcsprite-block_of_iron {
+  background-position: -1248px -96px;
+}
+
+.mcsprite-block_of_lapis_lazuli {
+  background-position: -1280px -96px;
+}
+
+.mcsprite-block_of_netherite {
+  background-position: -1312px -96px;
+}
+
+.mcsprite-block_of_quartz {
+  background-position: -1344px -96px;
+}
+
+.mcsprite-block_of_raw_copper {
+  background-position: -1376px -96px;
+}
+
+.mcsprite-block_of_raw_gold {
+  background-position: -1408px -96px;
+}
+
+.mcsprite-block_of_raw_iron {
+  background-position: -1440px -96px;
+}
+
+.mcsprite-block_of_redstone {
+  background-position: 0 -128px;
+}
+
+.mcsprite-block_of_stripped_bamboo {
+  background-position: -32px -128px;
+}
+
+.mcsprite-blocksprite_buttercup {
+  background-position: -64px -128px;
+}
+
+.mcsprite-blocksprite_moving_block {
+  background-position: -96px -128px;
+}
+
+.mcsprite-blocksprite_nether_sprouts {
+  background-position: -128px -128px;
+}
+
+.mcsprite-blue_banner {
+  background-position: -160px -128px;
+}
+
+.mcsprite-blue_bed {
+  background-position: -192px -128px;
+}
+
+.mcsprite-blue_candle {
+  background-position: -224px -128px;
+}
+
+.mcsprite-blue_carpet {
+  background-position: -256px -128px;
+}
+
+.mcsprite-blue_concrete {
+  background-position: -288px -128px;
+}
+
+.mcsprite-blue_concrete_powder {
+  background-position: -320px -128px;
+}
+
+.mcsprite-blue_dye {
+  background-position: -352px -128px;
+}
+
+.mcsprite-blue_firework_star {
+  background-position: -384px -128px;
+}
+
+.mcsprite-blue_glazed_terracotta {
+  background-position: -416px -128px;
+}
+
+.mcsprite-blue_ice {
+  background-position: -448px -128px;
+}
+
+.mcsprite-blue_orchid {
+  background-position: -480px -128px;
+}
+
+.mcsprite-blue_shield {
+  background-position: -512px -128px;
+}
+
+.mcsprite-blue_shulker_box {
+  background-position: -544px -128px;
+}
+
+.mcsprite-blue_stained_glass {
+  background-position: -576px -128px;
+}
+
+.mcsprite-blue_stained_glass_pane {
+  background-position: -608px -128px;
+}
+
+.mcsprite-blue_terracotta {
+  background-position: -640px -128px;
+}
+
+.mcsprite-blue_tinted_glass {
+  background-position: -672px -128px;
+}
+
+.mcsprite-blue_tinted_glass_pane {
+  background-position: -704px -128px;
+}
+
+.mcsprite-blue_wood_planks {
+  background-position: -736px -128px;
+}
+
+.mcsprite-blue_wool {
+  background-position: -768px -128px;
+}
+
+.mcsprite-boat {
+  background-position: -800px -128px;
+}
+
+.mcsprite-bone {
+  background-position: -832px -128px;
+}
+
+.mcsprite-bone_block {
+  background-position: -864px -128px;
+}
+
+.mcsprite-bone_meal {
+  background-position: -896px -128px;
+}
+
+.mcsprite-book {
+  background-position: -928px -128px;
+}
+
+.mcsprite-book_and_quill {
+  background-position: -960px -128px;
+}
+
+.mcsprite-bookshelf {
+  background-position: -992px -128px;
+}
+
+.mcsprite-bottle_o_enchanting {
+  background-position: -1024px -128px;
+}
+
+.mcsprite-bow {
+  background-position: -1056px -128px;
+}
+
+.mcsprite-bowl {
+  background-position: -1088px -128px;
+}
+
+.mcsprite-brain_coral {
+  background-position: -1120px -128px;
+}
+
+.mcsprite-brain_coral_block {
+  background-position: -1152px -128px;
+}
+
+.mcsprite-brain_coral_fan {
+  background-position: -1184px -128px;
+}
+
+.mcsprite-bread {
+  background-position: -1216px -128px;
+}
+
+.mcsprite-breeze_spawn_egg {
+  background-position: -1248px -128px;
+}
+
+.mcsprite-brewer_pottery_sherd {
+  background-position: -1280px -128px;
+}
+
+.mcsprite-brewing_stand {
+  background-position: -1312px -128px;
+}
+
+.mcsprite-brick {
+  background-position: -1344px -128px;
+}
+
+.mcsprite-brick_slab {
+  background-position: -1376px -128px;
+}
+
+.mcsprite-brick_slab_old {
+  background-position: -1408px -128px;
+}
+
+.mcsprite-brick_stairs {
+  background-position: -1440px -128px;
+}
+
+.mcsprite-brick_stairs_left {
+  background-position: 0 -160px;
+}
+
+.mcsprite-brick_wall {
+  background-position: -32px -160px;
+}
+
+.mcsprite-bricks {
+  background-position: -64px -160px;
+}
+
+.mcsprite-bricks_old {
+  background-position: -96px -160px;
+}
+
+.mcsprite-broken_anvil {
+  background-position: -128px -160px;
+}
+
+.mcsprite-broken_elytra {
+  background-position: -160px -160px;
+}
+
+.mcsprite-brown_banner {
+  background-position: -192px -160px;
+}
+
+.mcsprite-brown_bed {
+  background-position: -224px -160px;
+}
+
+.mcsprite-brown_candle {
+  background-position: -256px -160px;
+}
+
+.mcsprite-brown_carpet {
+  background-position: -288px -160px;
+}
+
+.mcsprite-brown_concrete {
+  background-position: -320px -160px;
+}
+
+.mcsprite-brown_concrete_powder {
+  background-position: -352px -160px;
+}
+
+.mcsprite-brown_dye {
+  background-position: -384px -160px;
+}
+
+.mcsprite-brown_firework_star {
+  background-position: -416px -160px;
+}
+
+.mcsprite-brown_glazed_terracotta {
+  background-position: -448px -160px;
+}
+
+.mcsprite-brown_mushroom {
+  background-position: -480px -160px;
+}
+
+.mcsprite-brown_mushroom_block {
+  background-position: -512px -160px;
+}
+
+.mcsprite-brown_shield {
+  background-position: -544px -160px;
+}
+
+.mcsprite-brown_shulker_box {
+  background-position: -576px -160px;
+}
+
+.mcsprite-brown_stained_glass {
+  background-position: -608px -160px;
+}
+
+.mcsprite-brown_stained_glass_pane {
+  background-position: -640px -160px;
+}
+
+.mcsprite-brown_terracotta {
+  background-position: -672px -160px;
+}
+
+.mcsprite-brown_tinted_glass {
+  background-position: -704px -160px;
+}
+
+.mcsprite-brown_tinted_glass_pane {
+  background-position: -736px -160px;
+}
+
+.mcsprite-brown_wood_planks {
+  background-position: -768px -160px;
+}
+
+.mcsprite-brown_wool {
+  background-position: -800px -160px;
+}
+
+.mcsprite-brush {
+  background-position: -832px -160px;
+}
+
+.mcsprite-bubble_column {
+  background-position: -864px -160px;
+}
+
+.mcsprite-bubble_coral {
+  background-position: -896px -160px;
+}
+
+.mcsprite-bubble_coral_block {
+  background-position: -928px -160px;
+}
+
+.mcsprite-bubble_coral_fan {
+  background-position: -960px -160px;
+}
+
+.mcsprite-bucket {
+  background-position: -992px -160px;
+}
+
+.mcsprite-bucket_of_axolotl {
+  background-position: -1024px -160px;
+}
+
+.mcsprite-bucket_of_cod {
+  background-position: -1056px -160px;
+}
+
+.mcsprite-bucket_of_pufferfish {
+  background-position: -1088px -160px;
+}
+
+.mcsprite-bucket_of_salmon {
+  background-position: -1120px -160px;
+}
+
+.mcsprite-bucket_of_tadpole {
+  background-position: -1152px -160px;
+}
+
+.mcsprite-bucket_of_tropical_fish {
+  background-position: -1184px -160px;
+}
+
+.mcsprite-budding_amethyst {
+  background-position: -1216px -160px;
+}
+
+.mcsprite-bundle {
+  background-position: -1248px -160px;
+}
+
+.mcsprite-burn_pottery_sherd {
+  background-position: -1280px -160px;
+}
+
+.mcsprite-cactus {
+  background-position: -1312px -160px;
+}
+
+.mcsprite-cactus_green {
+  background-position: -1344px -160px;
+}
+
+.mcsprite-cake {
+  background-position: -1376px -160px;
+}
+
+.mcsprite-calcite {
+  background-position: -1408px -160px;
+}
+
+.mcsprite-calibrated_sculk_sensor {
+  background-position: -1440px -160px;
+}
+
+.mcsprite-camel_spawn_egg {
+  background-position: 0 -192px;
+}
+
+.mcsprite-campfire {
+  background-position: -32px -192px;
+}
+
+.mcsprite-candle {
+  background-position: -64px -192px;
+}
+
+.mcsprite-carrot {
+  background-position: -96px -192px;
+}
+
+.mcsprite-carrot_on_a_stick {
+  background-position: -128px -192px;
+}
+
+.mcsprite-cartography_table {
+  background-position: -160px -192px;
+}
+
+.mcsprite-carved_pumpkin {
+  background-position: -192px -192px;
+}
+
+.mcsprite-cast_fishing_rod {
+  background-position: -224px -192px;
+}
+
+.mcsprite-cat_spawn_egg {
+  background-position: -256px -192px;
+}
+
+.mcsprite-cauldron {
+  background-position: -288px -192px;
+}
+
+.mcsprite-cave_spider_spawn_egg {
+  background-position: -320px -192px;
+}
+
+.mcsprite-chain {
+  background-position: -352px -192px;
+}
+
+.mcsprite-chain_command_block {
+  background-position: -384px -192px;
+}
+
+.mcsprite-chainmail_boots {
+  background-position: -416px -192px;
+}
+
+.mcsprite-chainmail_chestplate {
+  background-position: -448px -192px;
+}
+
+.mcsprite-chainmail_helmet {
+  background-position: -480px -192px;
+}
+
+.mcsprite-chainmail_leggings {
+  background-position: -512px -192px;
+}
+
+.mcsprite-charcoal {
+  background-position: -544px -192px;
+}
+
+.mcsprite-cherry_boat {
+  background-position: -576px -192px;
+}
+
+.mcsprite-cherry_boat_with_chest {
+  background-position: -608px -192px;
+}
+
+.mcsprite-cherry_button {
+  background-position: -640px -192px;
+}
+
+.mcsprite-cherry_door {
+  background-position: -672px -192px;
+}
+
+.mcsprite-cherry_fence {
+  background-position: -704px -192px;
+}
+
+.mcsprite-cherry_fence_gate {
+  background-position: -736px -192px;
+}
+
+.mcsprite-cherry_hanging_sign {
+  background-position: -768px -192px;
+}
+
+.mcsprite-cherry_leaves {
+  background-position: -800px -192px;
+}
+
+.mcsprite-cherry_log {
+  background-position: -832px -192px;
+}
+
+.mcsprite-cherry_planks {
+  background-position: -864px -192px;
+}
+
+.mcsprite-cherry_pressure_plate {
+  background-position: -896px -192px;
+}
+
+.mcsprite-cherry_sapling {
+  background-position: -928px -192px;
+}
+
+.mcsprite-cherry_sign {
+  background-position: -960px -192px;
+}
+
+.mcsprite-cherry_slab {
+  background-position: -992px -192px;
+}
+
+.mcsprite-cherry_stairs {
+  background-position: -1024px -192px;
+}
+
+.mcsprite-cherry_trapdoor {
+  background-position: -1056px -192px;
+}
+
+.mcsprite-cherry_wood {
+  background-position: -1088px -192px;
+}
+
+.mcsprite-chest {
+  background-position: -1120px -192px;
+}
+
+.mcsprite-chicken_spawn_egg {
+  background-position: -1152px -192px;
+}
+
+.mcsprite-chipped_anvil {
+  background-position: -1184px -192px;
+}
+
+.mcsprite-chiseled_bookshelf {
+  background-position: -1216px -192px;
+}
+
+.mcsprite-chiseled_copper {
+  background-position: -1248px -192px;
+}
+
+.mcsprite-chiseled_deepslate {
+  background-position: -1280px -192px;
+}
+
+.mcsprite-chiseled_nether_bricks {
+  background-position: -1312px -192px;
+}
+
+.mcsprite-chiseled_polished_blackstone {
+  background-position: -1344px -192px;
+}
+
+.mcsprite-chiseled_quartz_block {
+  background-position: -1376px -192px;
+}
+
+.mcsprite-chiseled_red_sandstone {
+  background-position: -1408px -192px;
+}
+
+.mcsprite-chiseled_sandstone {
+  background-position: -1440px -192px;
+}
+
+.mcsprite-chiseled_stone_bricks {
+  background-position: 0 -224px;
+}
+
+.mcsprite-chiseled_tuff {
+  background-position: -32px -224px;
+}
+
+.mcsprite-chiseled_tuff_bricks {
+  background-position: -64px -224px;
+}
+
+.mcsprite-chorus_flower {
+  background-position: -96px -224px;
+}
+
+.mcsprite-chorus_fruit {
+  background-position: -128px -224px;
+}
+
+.mcsprite-chorus_plant {
+  background-position: -160px -224px;
+}
+
+.mcsprite-clay {
+  background-position: -192px -224px;
+}
+
+.mcsprite-clay_ball {
+  background-position: -224px -224px;
+}
+
+.mcsprite-clock {
+  background-position: -256px -224px;
+}
+
+.mcsprite-clownfish {
+  background-position: -288px -224px;
+}
+
+.mcsprite-cluckshroom_spawn_egg {
+  background-position: -320px -224px;
+}
+
+.mcsprite-coal {
+  background-position: -352px -224px;
+}
+
+.mcsprite-coal_ore {
+  background-position: -384px -224px;
+}
+
+.mcsprite-coarse_dirt {
+  background-position: -416px -224px;
+}
+
+.mcsprite-coast_armor_trim {
+  background-position: -448px -224px;
+}
+
+.mcsprite-cobbled_deepslate {
+  background-position: -480px -224px;
+}
+
+.mcsprite-cobbled_deepslate_slab {
+  background-position: -512px -224px;
+}
+
+.mcsprite-cobbled_deepslate_stairs {
+  background-position: -544px -224px;
+}
+
+.mcsprite-cobbled_deepslate_wall {
+  background-position: -576px -224px;
+}
+
+.mcsprite-cobblestone {
+  background-position: -608px -224px;
+}
+
+.mcsprite-cobblestone_slab {
+  background-position: -640px -224px;
+}
+
+.mcsprite-cobblestone_stairs {
+  background-position: -672px -224px;
+}
+
+.mcsprite-cobblestone_stairs_left {
+  background-position: -704px -224px;
+}
+
+.mcsprite-cobblestone_wall {
+  background-position: -736px -224px;
+}
+
+.mcsprite-cobweb {
+  background-position: -768px -224px;
+}
+
+.mcsprite-cocoa {
+  background-position: -800px -224px;
+}
+
+.mcsprite-cocoa_beans {
+  background-position: -832px -224px;
+}
+
+.mcsprite-cod_spawn_egg {
+  background-position: -864px -224px;
+}
+
+.mcsprite-command_block {
+  background-position: -896px -224px;
+}
+
+.mcsprite-compass {
+  background-position: -928px -224px;
+}
+
+.mcsprite-composter {
+  background-position: -960px -224px;
+}
+
+.mcsprite-compound_creator {
+  background-position: -992px -224px;
+}
+
+.mcsprite-conduit {
+  background-position: -1024px -224px;
+}
+
+.mcsprite-cooked_beef {
+  background-position: -1056px -224px;
+}
+
+.mcsprite-cooked_chicken {
+  background-position: -1088px -224px;
+}
+
+.mcsprite-cooked_cod {
+  background-position: -1120px -224px;
+}
+
+.mcsprite-cooked_fish {
+  background-position: -1152px -224px;
+}
+
+.mcsprite-cooked_mutton {
+  background-position: -1184px -224px;
+}
+
+.mcsprite-cooked_porkchop {
+  background-position: -1216px -224px;
+}
+
+.mcsprite-cooked_rabbit {
+  background-position: -1248px -224px;
+}
+
+.mcsprite-cooked_salmon {
+  background-position: -1280px -224px;
+}
+
+.mcsprite-cookie {
+  background-position: -1312px -224px;
+}
+
+.mcsprite-copper_bulb {
+  background-position: -1344px -224px;
+}
+
+.mcsprite-copper_door {
+  background-position: -1376px -224px;
+}
+
+.mcsprite-copper_grate {
+  background-position: -1408px -224px;
+}
+
+.mcsprite-copper_horn {
+  background-position: -1440px -224px;
+}
+
+.mcsprite-copper_ingot {
+  background-position: 0 -256px;
+}
+
+.mcsprite-copper_ore {
+  background-position: -32px -256px;
+}
+
+.mcsprite-copper_spleaves {
+  background-position: -64px -256px;
+}
+
+.mcsprite-copper_trapdoor {
+  background-position: -96px -256px;
+}
+
+.mcsprite-copper_trim_chainmail_boots {
+  background-position: -128px -256px;
+}
+
+.mcsprite-copper_trim_chainmail_chestplate {
+  background-position: -160px -256px;
+}
+
+.mcsprite-copper_trim_chainmail_helmet {
+  background-position: -192px -256px;
+}
+
+.mcsprite-copper_trim_chainmail_leggings {
+  background-position: -224px -256px;
+}
+
+.mcsprite-copper_trim_diamond_boots {
+  background-position: -256px -256px;
+}
+
+.mcsprite-copper_trim_diamond_chestplate {
+  background-position: -288px -256px;
+}
+
+.mcsprite-copper_trim_diamond_helmet {
+  background-position: -320px -256px;
+}
+
+.mcsprite-copper_trim_diamond_leggings {
+  background-position: -352px -256px;
+}
+
+.mcsprite-copper_trim_golden_boots {
+  background-position: -384px -256px;
+}
+
+.mcsprite-copper_trim_golden_chestplate {
+  background-position: -416px -256px;
+}
+
+.mcsprite-copper_trim_golden_helmet {
+  background-position: -448px -256px;
+}
+
+.mcsprite-copper_trim_golden_leggings {
+  background-position: -480px -256px;
+}
+
+.mcsprite-copper_trim_iron_boots {
+  background-position: -512px -256px;
+}
+
+.mcsprite-copper_trim_iron_chestplate {
+  background-position: -544px -256px;
+}
+
+.mcsprite-copper_trim_iron_helmet {
+  background-position: -576px -256px;
+}
+
+.mcsprite-copper_trim_iron_leggings {
+  background-position: -608px -256px;
+}
+
+.mcsprite-copper_trim_leather_boots {
+  background-position: -640px -256px;
+}
+
+.mcsprite-copper_trim_leather_cap {
+  background-position: -672px -256px;
+}
+
+.mcsprite-copper_trim_leather_pants {
+  background-position: -704px -256px;
+}
+
+.mcsprite-copper_trim_leather_tunic {
+  background-position: -736px -256px;
+}
+
+.mcsprite-copper_trim_netherite_boots {
+  background-position: -768px -256px;
+}
+
+.mcsprite-copper_trim_netherite_chestplate {
+  background-position: -800px -256px;
+}
+
+.mcsprite-copper_trim_netherite_helmet {
+  background-position: -832px -256px;
+}
+
+.mcsprite-copper_trim_netherite_leggings {
+  background-position: -864px -256px;
+}
+
+.mcsprite-copper_trim_turtle_shell {
+  background-position: -896px -256px;
+}
+
+.mcsprite-cornflower {
+  background-position: -928px -256px;
+}
+
+.mcsprite-cow_spawn_egg {
+  background-position: -960px -256px;
+}
+
+.mcsprite-cracked_deepslate_bricks {
+  background-position: -992px -256px;
+}
+
+.mcsprite-cracked_deepslate_tiles {
+  background-position: -1024px -256px;
+}
+
+.mcsprite-cracked_nether_bricks {
+  background-position: -1056px -256px;
+}
+
+.mcsprite-cracked_polished_blackstone_bricks {
+  background-position: -1088px -256px;
+}
+
+.mcsprite-cracked_stone_bricks {
+  background-position: -1120px -256px;
+}
+
+.mcsprite-crafter {
+  background-position: -1152px -256px;
+}
+
+.mcsprite-crafting_table {
+  background-position: -1184px -256px;
+}
+
+.mcsprite-creeper_head {
+  background-position: -1216px -256px;
+}
+
+.mcsprite-creeper_spawn_egg {
+  background-position: -1248px -256px;
+}
+
+.mcsprite-crimson_button {
+  background-position: -1280px -256px;
+}
+
+.mcsprite-crimson_door {
+  background-position: -1312px -256px;
+}
+
+.mcsprite-crimson_fence {
+  background-position: -1344px -256px;
+}
+
+.mcsprite-crimson_fence_gate {
+  background-position: -1376px -256px;
+}
+
+.mcsprite-crimson_fungus {
+  background-position: -1408px -256px;
+}
+
+.mcsprite-crimson_hanging_sign {
+  background-position: -1440px -256px;
+}
+
+.mcsprite-crimson_hyphae {
+  background-position: 0 -288px;
+}
+
+.mcsprite-crimson_nylium {
+  background-position: -32px -288px;
+}
+
+.mcsprite-crimson_planks {
+  background-position: -64px -288px;
+}
+
+.mcsprite-crimson_pressure_plate {
+  background-position: -96px -288px;
+}
+
+.mcsprite-crimson_roots {
+  background-position: -128px -288px;
+}
+
+.mcsprite-crimson_sign {
+  background-position: -160px -288px;
+}
+
+.mcsprite-crimson_slab {
+  background-position: -192px -288px;
+}
+
+.mcsprite-crimson_stairs {
+  background-position: -224px -288px;
+}
+
+.mcsprite-crimson_stem {
+  background-position: -256px -288px;
+}
+
+.mcsprite-crimson_trapdoor {
+  background-position: -288px -288px;
+}
+
+.mcsprite-crossbow {
+  background-position: -320px -288px;
+}
+
+.mcsprite-crying_obsidian {
+  background-position: -352px -288px;
+}
+
+.mcsprite-crystallized_honey {
+  background-position: -384px -288px;
+}
+
+.mcsprite-cut_copper {
+  background-position: -416px -288px;
+}
+
+.mcsprite-cut_copper_slab {
+  background-position: -448px -288px;
+}
+
+.mcsprite-cut_copper_stairs {
+  background-position: -480px -288px;
+}
+
+.mcsprite-cut_red_sandstone {
+  background-position: -512px -288px;
+}
+
+.mcsprite-cut_red_sandstone_slab {
+  background-position: -544px -288px;
+}
+
+.mcsprite-cut_sandstone {
+  background-position: -576px -288px;
+}
+
+.mcsprite-cut_sandstone_slab {
+  background-position: -608px -288px;
+}
+
+.mcsprite-cyan_banner {
+  background-position: -640px -288px;
+}
+
+.mcsprite-cyan_bed {
+  background-position: -672px -288px;
+}
+
+.mcsprite-cyan_candle {
+  background-position: -704px -288px;
+}
+
+.mcsprite-cyan_carpet {
+  background-position: -736px -288px;
+}
+
+.mcsprite-cyan_concrete {
+  background-position: -768px -288px;
+}
+
+.mcsprite-cyan_concrete_powder {
+  background-position: -800px -288px;
+}
+
+.mcsprite-cyan_dye {
+  background-position: -832px -288px;
+}
+
+.mcsprite-cyan_firework_star {
+  background-position: -864px -288px;
+}
+
+.mcsprite-cyan_glazed_terracotta {
+  background-position: -896px -288px;
+}
+
+.mcsprite-cyan_shield {
+  background-position: -928px -288px;
+}
+
+.mcsprite-cyan_shulker_box {
+  background-position: -960px -288px;
+}
+
+.mcsprite-cyan_stained_glass {
+  background-position: -992px -288px;
+}
+
+.mcsprite-cyan_stained_glass_pane {
+  background-position: -1024px -288px;
+}
+
+.mcsprite-cyan_terracotta {
+  background-position: -1056px -288px;
+}
+
+.mcsprite-cyan_tinted_glass {
+  background-position: -1088px -288px;
+}
+
+.mcsprite-cyan_tinted_glass_pane {
+  background-position: -1120px -288px;
+}
+
+.mcsprite-cyan_wood_planks {
+  background-position: -1152px -288px;
+}
+
+.mcsprite-cyan_wool {
+  background-position: -1184px -288px;
+}
+
+.mcsprite-damaged_anvil {
+  background-position: -1216px -288px;
+}
+
+.mcsprite-damaged_arrow_loaded_crossbow {
+  background-position: -1248px -288px;
+}
+
+.mcsprite-damaged_bow {
+  background-position: -1280px -288px;
+}
+
+.mcsprite-damaged_brush {
+  background-position: -1312px -288px;
+}
+
+.mcsprite-damaged_carrot_on_a_stick {
+  background-position: -1344px -288px;
+}
+
+.mcsprite-damaged_chainmail_boots {
+  background-position: -1376px -288px;
+}
+
+.mcsprite-damaged_chainmail_chestplate {
+  background-position: -1408px -288px;
+}
+
+.mcsprite-damaged_chainmail_helmet {
+  background-position: -1440px -288px;
+}
+
+.mcsprite-damaged_chainmail_leggings {
+  background-position: 0 -320px;
+}
+
+.mcsprite-damaged_crossbow {
+  background-position: -32px -320px;
+}
+
+.mcsprite-damaged_diamond_axe {
+  background-position: -64px -320px;
+}
+
+.mcsprite-damaged_diamond_boots {
+  background-position: -96px -320px;
+}
+
+.mcsprite-damaged_diamond_chestplate {
+  background-position: -128px -320px;
+}
+
+.mcsprite-damaged_diamond_helmet {
+  background-position: -160px -320px;
+}
+
+.mcsprite-damaged_diamond_hoe {
+  background-position: -192px -320px;
+}
+
+.mcsprite-damaged_diamond_leggings {
+  background-position: -224px -320px;
+}
+
+.mcsprite-damaged_diamond_pickaxe {
+  background-position: -256px -320px;
+}
+
+.mcsprite-damaged_diamond_shovel {
+  background-position: -288px -320px;
+}
+
+.mcsprite-damaged_diamond_sword {
+  background-position: -320px -320px;
+}
+
+.mcsprite-damaged_elytra {
+  background-position: -352px -320px;
+}
+
+.mcsprite-damaged_firework_loaded_crossbow {
+  background-position: -384px -320px;
+}
+
+.mcsprite-damaged_fishing_rod {
+  background-position: -416px -320px;
+}
+
+.mcsprite-damaged_flint_and_steel {
+  background-position: -448px -320px;
+}
+
+.mcsprite-damaged_golden_axe {
+  background-position: -480px -320px;
+}
+
+.mcsprite-damaged_golden_boots {
+  background-position: -512px -320px;
+}
+
+.mcsprite-damaged_golden_chestplate {
+  background-position: -544px -320px;
+}
+
+.mcsprite-damaged_golden_helmet {
+  background-position: -576px -320px;
+}
+
+.mcsprite-damaged_golden_hoe {
+  background-position: -608px -320px;
+}
+
+.mcsprite-damaged_golden_leggings {
+  background-position: -640px -320px;
+}
+
+.mcsprite-damaged_golden_pickaxe {
+  background-position: -672px -320px;
+}
+
+.mcsprite-damaged_golden_shovel {
+  background-position: -704px -320px;
+}
+
+.mcsprite-damaged_golden_sword {
+  background-position: -736px -320px;
+}
+
+.mcsprite-damaged_iron_axe {
+  background-position: -768px -320px;
+}
+
+.mcsprite-damaged_iron_boots {
+  background-position: -800px -320px;
+}
+
+.mcsprite-damaged_iron_chestplate {
+  background-position: -832px -320px;
+}
+
+.mcsprite-damaged_iron_helmet {
+  background-position: -864px -320px;
+}
+
+.mcsprite-damaged_iron_hoe {
+  background-position: -896px -320px;
+}
+
+.mcsprite-damaged_iron_leggings {
+  background-position: -928px -320px;
+}
+
+.mcsprite-damaged_iron_pickaxe {
+  background-position: -960px -320px;
+}
+
+.mcsprite-damaged_iron_shovel {
+  background-position: -992px -320px;
+}
+
+.mcsprite-damaged_iron_sword {
+  background-position: -1024px -320px;
+}
+
+.mcsprite-damaged_leather_boots {
+  background-position: -1056px -320px;
+}
+
+.mcsprite-damaged_leather_cap {
+  background-position: -1088px -320px;
+}
+
+.mcsprite-damaged_leather_pants {
+  background-position: -1120px -320px;
+}
+
+.mcsprite-damaged_leather_tunic {
+  background-position: -1152px -320px;
+}
+
+.mcsprite-damaged_netherite_axe {
+  background-position: -1184px -320px;
+}
+
+.mcsprite-damaged_netherite_boots {
+  background-position: -1216px -320px;
+}
+
+.mcsprite-damaged_netherite_chestplate {
+  background-position: -1248px -320px;
+}
+
+.mcsprite-damaged_netherite_helmet {
+  background-position: -1280px -320px;
+}
+
+.mcsprite-damaged_netherite_hoe {
+  background-position: -1312px -320px;
+}
+
+.mcsprite-damaged_netherite_leggings {
+  background-position: -1344px -320px;
+}
+
+.mcsprite-damaged_netherite_pickaxe {
+  background-position: -1376px -320px;
+}
+
+.mcsprite-damaged_netherite_shovel {
+  background-position: -1408px -320px;
+}
+
+.mcsprite-damaged_netherite_sword {
+  background-position: -1440px -320px;
+}
+
+.mcsprite-damaged_shears {
+  background-position: 0 -352px;
+}
+
+.mcsprite-damaged_shield {
+  background-position: -32px -352px;
+}
+
+.mcsprite-damaged_stone_axe {
+  background-position: -64px -352px;
+}
+
+.mcsprite-damaged_stone_hoe {
+  background-position: -96px -352px;
+}
+
+.mcsprite-damaged_stone_pickaxe {
+  background-position: -128px -352px;
+}
+
+.mcsprite-damaged_stone_shovel {
+  background-position: -160px -352px;
+}
+
+.mcsprite-damaged_stone_sword {
+  background-position: -192px -352px;
+}
+
+.mcsprite-damaged_trident {
+  background-position: -224px -352px;
+}
+
+.mcsprite-damaged_turtle_helmet {
+  background-position: -256px -352px;
+}
+
+.mcsprite-damaged_turtle_shell {
+  background-position: -288px -352px;
+}
+
+.mcsprite-damaged_warped_fungus_on_a_stick {
+  background-position: -320px -352px;
+}
+
+.mcsprite-damaged_wooden_axe {
+  background-position: -352px -352px;
+}
+
+.mcsprite-damaged_wooden_hoe {
+  background-position: -384px -352px;
+}
+
+.mcsprite-damaged_wooden_pickaxe {
+  background-position: -416px -352px;
+}
+
+.mcsprite-damaged_wooden_shovel {
+  background-position: -448px -352px;
+}
+
+.mcsprite-damaged_wooden_sword {
+  background-position: -480px -352px;
+}
+
+.mcsprite-dandelion {
+  background-position: -512px -352px;
+}
+
+.mcsprite-dandelion_yellow {
+  background-position: -544px -352px;
+}
+
+.mcsprite-danger_pottery_sherd {
+  background-position: -576px -352px;
+}
+
+.mcsprite-dark_oak_boat {
+  background-position: -608px -352px;
+}
+
+.mcsprite-dark_oak_boat_with_chest {
+  background-position: -640px -352px;
+}
+
+.mcsprite-dark_oak_button {
+  background-position: -672px -352px;
+}
+
+.mcsprite-dark_oak_door {
+  background-position: -704px -352px;
+}
+
+.mcsprite-dark_oak_fence {
+  background-position: -736px -352px;
+}
+
+.mcsprite-dark_oak_fence_gate {
+  background-position: -768px -352px;
+}
+
+.mcsprite-dark_oak_hanging_sign {
+  background-position: -800px -352px;
+}
+
+.mcsprite-dark_oak_leaves {
+  background-position: -832px -352px;
+}
+
+.mcsprite-dark_oak_log {
+  background-position: -864px -352px;
+}
+
+.mcsprite-dark_oak_planks {
+  background-position: -896px -352px;
+}
+
+.mcsprite-dark_oak_pressure_plate {
+  background-position: -928px -352px;
+}
+
+.mcsprite-dark_oak_sapling {
+  background-position: -960px -352px;
+}
+
+.mcsprite-dark_oak_sign {
+  background-position: -992px -352px;
+}
+
+.mcsprite-dark_oak_slab {
+  background-position: -1024px -352px;
+}
+
+.mcsprite-dark_oak_stairs {
+  background-position: -1056px -352px;
+}
+
+.mcsprite-dark_oak_trapdoor {
+  background-position: -1088px -352px;
+}
+
+.mcsprite-dark_oak_wood {
+  background-position: -1120px -352px;
+}
+
+.mcsprite-dark_prismarine {
+  background-position: -1152px -352px;
+}
+
+.mcsprite-dark_prismarine_slab {
+  background-position: -1184px -352px;
+}
+
+.mcsprite-dark_prismarine_stairs {
+  background-position: -1216px -352px;
+}
+
+.mcsprite-daylight_detector {
+  background-position: -1248px -352px;
+}
+
+.mcsprite-dead_brain_coral {
+  background-position: -1280px -352px;
+}
+
+.mcsprite-dead_brain_coral_block {
+  background-position: -1312px -352px;
+}
+
+.mcsprite-dead_brain_coral_fan {
+  background-position: -1344px -352px;
+}
+
+.mcsprite-dead_bubble_coral {
+  background-position: -1376px -352px;
+}
+
+.mcsprite-dead_bubble_coral_block {
+  background-position: -1408px -352px;
+}
+
+.mcsprite-dead_bubble_coral_fan {
+  background-position: -1440px -352px;
+}
+
+.mcsprite-dead_bush {
+  background-position: 0 -384px;
+}
+
+.mcsprite-dead_coral {
+  background-position: -32px -384px;
+}
+
+.mcsprite-dead_fire_coral {
+  background-position: -64px -384px;
+}
+
+.mcsprite-dead_fire_coral_block {
+  background-position: -96px -384px;
+}
+
+.mcsprite-dead_fire_coral_fan {
+  background-position: -128px -384px;
+}
+
+.mcsprite-dead_horn_coral {
+  background-position: -160px -384px;
+}
+
+.mcsprite-dead_horn_coral_block {
+  background-position: -192px -384px;
+}
+
+.mcsprite-dead_horn_coral_fan {
+  background-position: -224px -384px;
+}
+
+.mcsprite-dead_tube_coral {
+  background-position: -256px -384px;
+}
+
+.mcsprite-dead_tube_coral_block {
+  background-position: -288px -384px;
+}
+
+.mcsprite-dead_tube_coral_fan {
+  background-position: -320px -384px;
+}
+
+.mcsprite-debug_stick {
+  background-position: -352px -384px;
+}
+
+.mcsprite-decorated_pot {
+  background-position: -384px -384px;
+}
+
+.mcsprite-deepslate {
+  background-position: -416px -384px;
+}
+
+.mcsprite-deepslate_brick_slab {
+  background-position: -448px -384px;
+}
+
+.mcsprite-deepslate_brick_stairs {
+  background-position: -480px -384px;
+}
+
+.mcsprite-deepslate_brick_wall {
+  background-position: -512px -384px;
+}
+
+.mcsprite-deepslate_bricks {
+  background-position: -544px -384px;
+}
+
+.mcsprite-deepslate_coal_ore {
+  background-position: -576px -384px;
+}
+
+.mcsprite-deepslate_copper_ore {
+  background-position: -608px -384px;
+}
+
+.mcsprite-deepslate_diamond_ore {
+  background-position: -640px -384px;
+}
+
+.mcsprite-deepslate_emerald_ore {
+  background-position: -672px -384px;
+}
+
+.mcsprite-deepslate_gold_ore {
+  background-position: -704px -384px;
+}
+
+.mcsprite-deepslate_iron_ore {
+  background-position: -736px -384px;
+}
+
+.mcsprite-deepslate_lapis_lazuli_ore {
+  background-position: -768px -384px;
+}
+
+.mcsprite-deepslate_redstone_ore {
+  background-position: -800px -384px;
+}
+
+.mcsprite-deepslate_tile_slab {
+  background-position: -832px -384px;
+}
+
+.mcsprite-deepslate_tile_stairs {
+  background-position: -864px -384px;
+}
+
+.mcsprite-deepslate_tile_wall {
+  background-position: -896px -384px;
+}
+
+.mcsprite-deepslate_tiles {
+  background-position: -928px -384px;
+}
+
+.mcsprite-desert_village_map {
+  background-position: -960px -384px;
+}
+
+.mcsprite-detector_rail {
+  background-position: -992px -384px;
+}
+
+.mcsprite-diamond {
+  background-position: -1024px -384px;
+}
+
+.mcsprite-diamond_axe {
+  background-position: -1056px -384px;
+}
+
+.mcsprite-diamond_boots {
+  background-position: -1088px -384px;
+}
+
+.mcsprite-diamond_chestplate {
+  background-position: -1120px -384px;
+}
+
+.mcsprite-diamond_helmet {
+  background-position: -1152px -384px;
+}
+
+.mcsprite-diamond_hoe {
+  background-position: -1184px -384px;
+}
+
+.mcsprite-diamond_horse_armor {
+  background-position: -1216px -384px;
+}
+
+.mcsprite-diamond_leggings {
+  background-position: -1248px -384px;
+}
+
+.mcsprite-diamond_ore {
+  background-position: -1280px -384px;
+}
+
+.mcsprite-diamond_pickaxe {
+  background-position: -1312px -384px;
+}
+
+.mcsprite-diamond_shovel {
+  background-position: -1344px -384px;
+}
+
+.mcsprite-diamond_sword {
+  background-position: -1376px -384px;
+}
+
+.mcsprite-diamond_trim_chainmail_boots {
+  background-position: -1408px -384px;
+}
+
+.mcsprite-diamond_trim_chainmail_chestplate {
+  background-position: -1440px -384px;
+}
+
+.mcsprite-diamond_trim_chainmail_helmet {
+  background-position: 0 -416px;
+}
+
+.mcsprite-diamond_trim_chainmail_leggings {
+  background-position: -32px -416px;
+}
+
+.mcsprite-diamond_trim_diamond_boots {
+  background-position: -64px -416px;
+}
+
+.mcsprite-diamond_trim_diamond_chestplate {
+  background-position: -96px -416px;
+}
+
+.mcsprite-diamond_trim_diamond_helmet {
+  background-position: -128px -416px;
+}
+
+.mcsprite-diamond_trim_diamond_leggings {
+  background-position: -160px -416px;
+}
+
+.mcsprite-diamond_trim_golden_boots {
+  background-position: -192px -416px;
+}
+
+.mcsprite-diamond_trim_golden_chestplate {
+  background-position: -224px -416px;
+}
+
+.mcsprite-diamond_trim_golden_helmet {
+  background-position: -256px -416px;
+}
+
+.mcsprite-diamond_trim_golden_leggings {
+  background-position: -288px -416px;
+}
+
+.mcsprite-diamond_trim_iron_boots {
+  background-position: -320px -416px;
+}
+
+.mcsprite-diamond_trim_iron_chestplate {
+  background-position: -352px -416px;
+}
+
+.mcsprite-diamond_trim_iron_helmet {
+  background-position: -384px -416px;
+}
+
+.mcsprite-diamond_trim_iron_leggings {
+  background-position: -416px -416px;
+}
+
+.mcsprite-diamond_trim_leather_boots {
+  background-position: -448px -416px;
+}
+
+.mcsprite-diamond_trim_leather_cap {
+  background-position: -480px -416px;
+}
+
+.mcsprite-diamond_trim_leather_pants {
+  background-position: -512px -416px;
+}
+
+.mcsprite-diamond_trim_leather_tunic {
+  background-position: -544px -416px;
+}
+
+.mcsprite-diamond_trim_netherite_boots {
+  background-position: -576px -416px;
+}
+
+.mcsprite-diamond_trim_netherite_chestplate {
+  background-position: -608px -416px;
+}
+
+.mcsprite-diamond_trim_netherite_helmet {
+  background-position: -640px -416px;
+}
+
+.mcsprite-diamond_trim_netherite_leggings {
+  background-position: -672px -416px;
+}
+
+.mcsprite-diamond_trim_turtle_shell {
+  background-position: -704px -416px;
+}
+
+.mcsprite-diorite {
+  background-position: -736px -416px;
+}
+
+.mcsprite-diorite_slab {
+  background-position: -768px -416px;
+}
+
+.mcsprite-diorite_stairs {
+  background-position: -800px -416px;
+}
+
+.mcsprite-diorite_wall {
+  background-position: -832px -416px;
+}
+
+.mcsprite-dirt {
+  background-position: -864px -416px;
+}
+
+.mcsprite-dirt_path {
+  background-position: -896px -416px;
+}
+
+.mcsprite-disc_fragment_5 {
+  background-position: -928px -416px;
+}
+
+.mcsprite-dispenser {
+  background-position: -960px -416px;
+}
+
+.mcsprite-dolphin_spawn_egg {
+  background-position: -992px -416px;
+}
+
+.mcsprite-donkey_spawn_egg {
+  background-position: -1024px -416px;
+}
+
+.mcsprite-double_smooth_stone_slab {
+  background-position: -1056px -416px;
+}
+
+.mcsprite-dragon_egg {
+  background-position: -1088px -416px;
+}
+
+.mcsprite-dragon_head {
+  background-position: -1120px -416px;
+}
+
+.mcsprite-dragons_breath {
+  background-position: -1152px -416px;
+}
+
+.mcsprite-dried_kelp {
+  background-position: -1184px -416px;
+}
+
+.mcsprite-dried_kelp_block {
+  background-position: -1216px -416px;
+}
+
+.mcsprite-dripstone_block {
+  background-position: -1248px -416px;
+}
+
+.mcsprite-dropper {
+  background-position: -1280px -416px;
+}
+
+.mcsprite-drowned_spawn_egg {
+  background-position: -1312px -416px;
+}
+
+.mcsprite-dune_armor_trim {
+  background-position: -1344px -416px;
+}
+
+.mcsprite-echo_shard {
+  background-position: -1376px -416px;
+}
+
+.mcsprite-egg {
+  background-position: -1408px -416px;
+}
+
+.mcsprite-elder_guardian_spawn_egg {
+  background-position: -1440px -416px;
+}
+
+.mcsprite-element_constructor {
+  background-position: 0 -448px;
+}
+
+.mcsprite-elytra {
+  background-position: -32px -448px;
+}
+
+.mcsprite-emerald {
+  background-position: -64px -448px;
+}
+
+.mcsprite-emerald_ore {
+  background-position: -96px -448px;
+}
+
+.mcsprite-emerald_trim_chainmail_boots {
+  background-position: -128px -448px;
+}
+
+.mcsprite-emerald_trim_chainmail_chestplate {
+  background-position: -160px -448px;
+}
+
+.mcsprite-emerald_trim_chainmail_helmet {
+  background-position: -192px -448px;
+}
+
+.mcsprite-emerald_trim_chainmail_leggings {
+  background-position: -224px -448px;
+}
+
+.mcsprite-emerald_trim_diamond_boots {
+  background-position: -256px -448px;
+}
+
+.mcsprite-emerald_trim_diamond_chestplate {
+  background-position: -288px -448px;
+}
+
+.mcsprite-emerald_trim_diamond_helmet {
+  background-position: -320px -448px;
+}
+
+.mcsprite-emerald_trim_diamond_leggings {
+  background-position: -352px -448px;
+}
+
+.mcsprite-emerald_trim_golden_boots {
+  background-position: -384px -448px;
+}
+
+.mcsprite-emerald_trim_golden_chestplate {
+  background-position: -416px -448px;
+}
+
+.mcsprite-emerald_trim_golden_helmet {
+  background-position: -448px -448px;
+}
+
+.mcsprite-emerald_trim_golden_leggings {
+  background-position: -480px -448px;
+}
+
+.mcsprite-emerald_trim_iron_boots {
+  background-position: -512px -448px;
+}
+
+.mcsprite-emerald_trim_iron_chestplate {
+  background-position: -544px -448px;
+}
+
+.mcsprite-emerald_trim_iron_helmet {
+  background-position: -576px -448px;
+}
+
+.mcsprite-emerald_trim_iron_leggings {
+  background-position: -608px -448px;
+}
+
+.mcsprite-emerald_trim_leather_boots {
+  background-position: -640px -448px;
+}
+
+.mcsprite-emerald_trim_leather_cap {
+  background-position: -672px -448px;
+}
+
+.mcsprite-emerald_trim_leather_pants {
+  background-position: -704px -448px;
+}
+
+.mcsprite-emerald_trim_leather_tunic {
+  background-position: -736px -448px;
+}
+
+.mcsprite-emerald_trim_netherite_boots {
+  background-position: -768px -448px;
+}
+
+.mcsprite-emerald_trim_netherite_chestplate {
+  background-position: -800px -448px;
+}
+
+.mcsprite-emerald_trim_netherite_helmet {
+  background-position: -832px -448px;
+}
+
+.mcsprite-emerald_trim_netherite_leggings {
+  background-position: -864px -448px;
+}
+
+.mcsprite-emerald_trim_turtle_shell {
+  background-position: -896px -448px;
+}
+
+.mcsprite-empty_map {
+  background-position: -928px -448px;
+}
+
+.mcsprite-enchanted_book {
+  background-position: -960px -448px;
+}
+
+.mcsprite-enchanted_golden_apple {
+  background-position: -992px -448px;
+}
+
+.mcsprite-enchanting_table {
+  background-position: -1024px -448px;
+}
+
+.mcsprite-end_crystal {
+  background-position: -1056px -448px;
+}
+
+.mcsprite-end_gateway {
+  background-position: -1088px -448px;
+}
+
+.mcsprite-end_portal {
+  background-position: -1120px -448px;
+}
+
+.mcsprite-end_portal_frame {
+  background-position: -1152px -448px;
+}
+
+.mcsprite-end_rod {
+  background-position: -1184px -448px;
+}
+
+.mcsprite-end_stone {
+  background-position: -1216px -448px;
+}
+
+.mcsprite-end_stone_brick_slab {
+  background-position: -1248px -448px;
+}
+
+.mcsprite-end_stone_brick_stairs {
+  background-position: -1280px -448px;
+}
+
+.mcsprite-end_stone_brick_wall {
+  background-position: -1312px -448px;
+}
+
+.mcsprite-end_stone_bricks {
+  background-position: -1344px -448px;
+}
+
+.mcsprite-ender_chest {
+  background-position: -1376px -448px;
+}
+
+.mcsprite-ender_dragon_spawn_egg {
+  background-position: -1408px -448px;
+}
+
+.mcsprite-ender_pearl {
+  background-position: -1440px -448px;
+}
+
+.mcsprite-enderman_spawn_egg {
+  background-position: 0 -480px;
+}
+
+.mcsprite-endermite_spawn_egg {
+  background-position: -32px -480px;
+}
+
+.mcsprite-evoker_spawn_egg {
+  background-position: -64px -480px;
+}
+
+.mcsprite-explorer_pottery_sherd {
+  background-position: -96px -480px;
+}
+
+.mcsprite-exposed_chiseled_copper {
+  background-position: -128px -480px;
+}
+
+.mcsprite-exposed_copper {
+  background-position: -160px -480px;
+}
+
+.mcsprite-exposed_copper_bulb {
+  background-position: -192px -480px;
+}
+
+.mcsprite-exposed_copper_door {
+  background-position: -224px -480px;
+}
+
+.mcsprite-exposed_copper_grate {
+  background-position: -256px -480px;
+}
+
+.mcsprite-exposed_copper_trapdoor {
+  background-position: -288px -480px;
+}
+
+.mcsprite-exposed_cut_copper {
+  background-position: -320px -480px;
+}
+
+.mcsprite-exposed_cut_copper_slab {
+  background-position: -352px -480px;
+}
+
+.mcsprite-exposed_cut_copper_stairs {
+  background-position: -384px -480px;
+}
+
+.mcsprite-eye_armor_trim {
+  background-position: -416px -480px;
+}
+
+.mcsprite-eye_drops {
+  background-position: -448px -480px;
+}
+
+.mcsprite-eye_of_ender {
+  background-position: -480px -480px;
+}
+
+.mcsprite-farmland {
+  background-position: -512px -480px;
+}
+
+.mcsprite-feather {
+  background-position: -544px -480px;
+}
+
+.mcsprite-fermented_spider_eye {
+  background-position: -576px -480px;
+}
+
+.mcsprite-fern {
+  background-position: -608px -480px;
+}
+
+.mcsprite-filled_bundle {
+  background-position: -640px -480px;
+}
+
+.mcsprite-fire_charge {
+  background-position: -672px -480px;
+}
+
+.mcsprite-fire_coral {
+  background-position: -704px -480px;
+}
+
+.mcsprite-fire_coral_block {
+  background-position: -736px -480px;
+}
+
+.mcsprite-fire_coral_fan {
+  background-position: -768px -480px;
+}
+
+.mcsprite-firefly_spawn_egg {
+  background-position: -800px -480px;
+}
+
+.mcsprite-firework_loaded_crossbow {
+  background-position: -832px -480px;
+}
+
+.mcsprite-firework_rocket {
+  background-position: -864px -480px;
+}
+
+.mcsprite-firework_star {
+  background-position: -896px -480px;
+}
+
+.mcsprite-firework_star_pink {
+  background-position: -928px -480px;
+}
+
+.mcsprite-fishing_rod {
+  background-position: -960px -480px;
+}
+
+.mcsprite-fletching_table {
+  background-position: -992px -480px;
+}
+
+.mcsprite-flint {
+  background-position: -1024px -480px;
+}
+
+.mcsprite-flint_and_steel {
+  background-position: -1056px -480px;
+}
+
+.mcsprite-flower_pot {
+  background-position: -1088px -480px;
+}
+
+.mcsprite-flowering_azalea {
+  background-position: -1120px -480px;
+}
+
+.mcsprite-flowering_azalea_leaves {
+  background-position: -1152px -480px;
+}
+
+.mcsprite-fox_spawn_egg {
+  background-position: -1184px -480px;
+}
+
+.mcsprite-friend_pottery_sherd {
+  background-position: -1216px -480px;
+}
+
+.mcsprite-frog_spawn_egg {
+  background-position: -1248px -480px;
+}
+
+.mcsprite-frogspawn {
+  background-position: -1280px -480px;
+}
+
+.mcsprite-frosted_ice {
+  background-position: -1312px -480px;
+}
+
+.mcsprite-furnace {
+  background-position: -1344px -480px;
+}
+
+.mcsprite-ghast_spawn_egg {
+  background-position: -1376px -480px;
+}
+
+.mcsprite-ghast_tear {
+  background-position: -1408px -480px;
+}
+
+.mcsprite-gilded_blackstone {
+  background-position: -1440px -480px;
+}
+
+.mcsprite-glass {
+  background-position: 0 -512px;
+}
+
+.mcsprite-glass_bottle {
+  background-position: -32px -512px;
+}
+
+.mcsprite-glass_pane {
+  background-position: -64px -512px;
+}
+
+.mcsprite-glistering_melon_slice {
+  background-position: -96px -512px;
+}
+
+.mcsprite-glow_berries {
+  background-position: -128px -512px;
+}
+
+.mcsprite-glow_ink_sac {
+  background-position: -160px -512px;
+}
+
+.mcsprite-glow_item_frame {
+  background-position: -192px -512px;
+}
+
+.mcsprite-glow_lichen {
+  background-position: -224px -512px;
+}
+
+.mcsprite-glow_squid_spawn_egg {
+  background-position: -256px -512px;
+}
+
+.mcsprite-glowstone {
+  background-position: -288px -512px;
+}
+
+.mcsprite-glowstone_dust {
+  background-position: -320px -512px;
+}
+
+.mcsprite-goat_horn {
+  background-position: -352px -512px;
+}
+
+.mcsprite-goat_spawn_egg {
+  background-position: -384px -512px;
+}
+
+.mcsprite-gold_ingot {
+  background-position: -416px -512px;
+}
+
+.mcsprite-gold_nugget {
+  background-position: -448px -512px;
+}
+
+.mcsprite-gold_ore {
+  background-position: -480px -512px;
+}
+
+.mcsprite-gold_trim_chainmail_boots {
+  background-position: -512px -512px;
+}
+
+.mcsprite-gold_trim_chainmail_chestplate {
+  background-position: -544px -512px;
+}
+
+.mcsprite-gold_trim_chainmail_helmet {
+  background-position: -576px -512px;
+}
+
+.mcsprite-gold_trim_chainmail_leggings {
+  background-position: -608px -512px;
+}
+
+.mcsprite-gold_trim_diamond_boots {
+  background-position: -640px -512px;
+}
+
+.mcsprite-gold_trim_diamond_chestplate {
+  background-position: -672px -512px;
+}
+
+.mcsprite-gold_trim_diamond_helmet {
+  background-position: -704px -512px;
+}
+
+.mcsprite-gold_trim_diamond_leggings {
+  background-position: -736px -512px;
+}
+
+.mcsprite-gold_trim_golden_boots {
+  background-position: -768px -512px;
+}
+
+.mcsprite-gold_trim_golden_chestplate {
+  background-position: -800px -512px;
+}
+
+.mcsprite-gold_trim_golden_helmet {
+  background-position: -832px -512px;
+}
+
+.mcsprite-gold_trim_golden_leggings {
+  background-position: -864px -512px;
+}
+
+.mcsprite-gold_trim_iron_boots {
+  background-position: -896px -512px;
+}
+
+.mcsprite-gold_trim_iron_chestplate {
+  background-position: -928px -512px;
+}
+
+.mcsprite-gold_trim_iron_helmet {
+  background-position: -960px -512px;
+}
+
+.mcsprite-gold_trim_iron_leggings {
+  background-position: -992px -512px;
+}
+
+.mcsprite-gold_trim_leather_boots {
+  background-position: -1024px -512px;
+}
+
+.mcsprite-gold_trim_leather_cap {
+  background-position: -1056px -512px;
+}
+
+.mcsprite-gold_trim_leather_pants {
+  background-position: -1088px -512px;
+}
+
+.mcsprite-gold_trim_leather_tunic {
+  background-position: -1120px -512px;
+}
+
+.mcsprite-gold_trim_netherite_boots {
+  background-position: -1152px -512px;
+}
+
+.mcsprite-gold_trim_netherite_chestplate {
+  background-position: -1184px -512px;
+}
+
+.mcsprite-gold_trim_netherite_helmet {
+  background-position: -1216px -512px;
+}
+
+.mcsprite-gold_trim_netherite_leggings {
+  background-position: -1248px -512px;
+}
+
+.mcsprite-gold_trim_turtle_shell {
+  background-position: -1280px -512px;
+}
+
+.mcsprite-golden_apple {
+  background-position: -1312px -512px;
+}
+
+.mcsprite-golden_axe {
+  background-position: -1344px -512px;
+}
+
+.mcsprite-golden_boots {
+  background-position: -1376px -512px;
+}
+
+.mcsprite-golden_carrot {
+  background-position: -1408px -512px;
+}
+
+.mcsprite-golden_chestplate {
+  background-position: -1440px -512px;
+}
+
+.mcsprite-golden_helmet {
+  background-position: 0 -544px;
+}
+
+.mcsprite-golden_hoe {
+  background-position: -32px -544px;
+}
+
+.mcsprite-golden_horse_armor {
+  background-position: -64px -544px;
+}
+
+.mcsprite-golden_leggings {
+  background-position: -96px -544px;
+}
+
+.mcsprite-golden_pickaxe {
+  background-position: -128px -544px;
+}
+
+.mcsprite-golden_shovel {
+  background-position: -160px -544px;
+}
+
+.mcsprite-golden_sword {
+  background-position: -192px -544px;
+}
+
+.mcsprite-granite {
+  background-position: -224px -544px;
+}
+
+.mcsprite-granite_slab {
+  background-position: -256px -544px;
+}
+
+.mcsprite-granite_stairs {
+  background-position: -288px -544px;
+}
+
+.mcsprite-granite_wall {
+  background-position: -320px -544px;
+}
+
+.mcsprite-grass_block {
+  background-position: -352px -544px;
+}
+
+.mcsprite-gravel {
+  background-position: -384px -544px;
+}
+
+.mcsprite-gray_banner {
+  background-position: -416px -544px;
+}
+
+.mcsprite-gray_bed {
+  background-position: -448px -544px;
+}
+
+.mcsprite-gray_candle {
+  background-position: -480px -544px;
+}
+
+.mcsprite-gray_carpet {
+  background-position: -512px -544px;
+}
+
+.mcsprite-gray_concrete {
+  background-position: -544px -544px;
+}
+
+.mcsprite-gray_concrete_powder {
+  background-position: -576px -544px;
+}
+
+.mcsprite-gray_dye {
+  background-position: -608px -544px;
+}
+
+.mcsprite-gray_firework_star {
+  background-position: -640px -544px;
+}
+
+.mcsprite-gray_glazed_terracotta {
+  background-position: -672px -544px;
+}
+
+.mcsprite-gray_shield {
+  background-position: -704px -544px;
+}
+
+.mcsprite-gray_shulker_box {
+  background-position: -736px -544px;
+}
+
+.mcsprite-gray_stained_glass {
+  background-position: -768px -544px;
+}
+
+.mcsprite-gray_stained_glass_pane {
+  background-position: -800px -544px;
+}
+
+.mcsprite-gray_terracotta {
+  background-position: -832px -544px;
+}
+
+.mcsprite-gray_tinted_glass {
+  background-position: -864px -544px;
+}
+
+.mcsprite-gray_tinted_glass_pane {
+  background-position: -896px -544px;
+}
+
+.mcsprite-gray_wood_planks {
+  background-position: -928px -544px;
+}
+
+.mcsprite-gray_wool {
+  background-position: -960px -544px;
+}
+
+.mcsprite-green_banner {
+  background-position: -992px -544px;
+}
+
+.mcsprite-green_bed {
+  background-position: -1024px -544px;
+}
+
+.mcsprite-green_candle {
+  background-position: -1056px -544px;
+}
+
+.mcsprite-green_carpet {
+  background-position: -1088px -544px;
+}
+
+.mcsprite-green_concrete {
+  background-position: -1120px -544px;
+}
+
+.mcsprite-green_concrete_powder {
+  background-position: -1152px -544px;
+}
+
+.mcsprite-green_dye {
+  background-position: -1184px -544px;
+}
+
+.mcsprite-green_firework_star {
+  background-position: -1216px -544px;
+}
+
+.mcsprite-green_glazed_terracotta {
+  background-position: -1248px -544px;
+}
+
+.mcsprite-green_shield {
+  background-position: -1280px -544px;
+}
+
+.mcsprite-green_shulker_box {
+  background-position: -1312px -544px;
+}
+
+.mcsprite-green_stained_glass {
+  background-position: -1344px -544px;
+}
+
+.mcsprite-green_stained_glass_pane {
+  background-position: -1376px -544px;
+}
+
+.mcsprite-green_terracotta {
+  background-position: -1408px -544px;
+}
+
+.mcsprite-green_tinted_glass {
+  background-position: -1440px -544px;
+}
+
+.mcsprite-green_tinted_glass_pane {
+  background-position: 0 -576px;
+}
+
+.mcsprite-green_wool {
+  background-position: -32px -576px;
+}
+
+.mcsprite-grindstone {
+  background-position: -64px -576px;
+}
+
+.mcsprite-guardian_spawn_egg {
+  background-position: -96px -576px;
+}
+
+.mcsprite-gunpowder {
+  background-position: -128px -576px;
+}
+
+.mcsprite-half_filled_bundle {
+  background-position: -160px -576px;
+}
+
+.mcsprite-hanging_roots {
+  background-position: -192px -576px;
+}
+
+.mcsprite-hardened_black_stained_glass {
+  background-position: -224px -576px;
+}
+
+.mcsprite-hardened_black_stained_glass_pane {
+  background-position: -256px -576px;
+}
+
+.mcsprite-hardened_blue_stained_glass {
+  background-position: -288px -576px;
+}
+
+.mcsprite-hardened_blue_stained_glass_pane {
+  background-position: -320px -576px;
+}
+
+.mcsprite-hardened_brown_stained_glass {
+  background-position: -352px -576px;
+}
+
+.mcsprite-hardened_brown_stained_glass_pane {
+  background-position: -384px -576px;
+}
+
+.mcsprite-hardened_cyan_stained_glass {
+  background-position: -416px -576px;
+}
+
+.mcsprite-hardened_cyan_stained_glass_pane {
+  background-position: -448px -576px;
+}
+
+.mcsprite-hardened_glass {
+  background-position: -480px -576px;
+}
+
+.mcsprite-hardened_glass_pane {
+  background-position: -512px -576px;
+}
+
+.mcsprite-hardened_gray_stained_glass {
+  background-position: -544px -576px;
+}
+
+.mcsprite-hardened_gray_stained_glass_pane {
+  background-position: -576px -576px;
+}
+
+.mcsprite-hardened_green_stained_glass {
+  background-position: -608px -576px;
+}
+
+.mcsprite-hardened_green_stained_glass_pane {
+  background-position: -640px -576px;
+}
+
+.mcsprite-hardened_light_blue_stained_glass {
+  background-position: -672px -576px;
+}
+
+.mcsprite-hardened_light_blue_stained_glass_pane {
+  background-position: -704px -576px;
+}
+
+.mcsprite-hardened_light_gray_stained_glass {
+  background-position: -736px -576px;
+}
+
+.mcsprite-hardened_light_gray_stained_glass_pane {
+  background-position: -768px -576px;
+}
+
+.mcsprite-hardened_lime_stained_glass {
+  background-position: -800px -576px;
+}
+
+.mcsprite-hardened_lime_stained_glass_pane {
+  background-position: -832px -576px;
+}
+
+.mcsprite-hardened_magenta_stained_glass {
+  background-position: -864px -576px;
+}
+
+.mcsprite-hardened_magenta_stained_glass_pane {
+  background-position: -896px -576px;
+}
+
+.mcsprite-hardened_orange_stained_glass {
+  background-position: -928px -576px;
+}
+
+.mcsprite-hardened_orange_stained_glass_pane {
+  background-position: -960px -576px;
+}
+
+.mcsprite-hardened_pink_stained_glass {
+  background-position: -992px -576px;
+}
+
+.mcsprite-hardened_pink_stained_glass_pane {
+  background-position: -1024px -576px;
+}
+
+.mcsprite-hardened_purple_stained_glass {
+  background-position: -1056px -576px;
+}
+
+.mcsprite-hardened_purple_stained_glass_pane {
+  background-position: -1088px -576px;
+}
+
+.mcsprite-hardened_red_stained_glass {
+  background-position: -1120px -576px;
+}
+
+.mcsprite-hardened_red_stained_glass_pane {
+  background-position: -1152px -576px;
+}
+
+.mcsprite-hardened_white_stained_glass {
+  background-position: -1184px -576px;
+}
+
+.mcsprite-hardened_white_stained_glass_pane {
+  background-position: -1216px -576px;
+}
+
+.mcsprite-hardened_yellow_stained_glass {
+  background-position: -1248px -576px;
+}
+
+.mcsprite-hardened_yellow_stained_glass_pane {
+  background-position: -1280px -576px;
+}
+
+.mcsprite-hay_bale {
+  background-position: -1312px -576px;
+}
+
+.mcsprite-heart_of_the_sea {
+  background-position: -1344px -576px;
+}
+
+.mcsprite-heart_pottery_sherd {
+  background-position: -1376px -576px;
+}
+
+.mcsprite-heartbreak_pottery_sherd {
+  background-position: -1408px -576px;
+}
+
+.mcsprite-heavy_weighted_pressure_plate {
+  background-position: -1440px -576px;
+}
+
+.mcsprite-hoglin_spawn_egg {
+  background-position: 0 -608px;
+}
+
+.mcsprite-honey_block {
+  background-position: -32px -608px;
+}
+
+.mcsprite-honey_bottle {
+  background-position: -64px -608px;
+}
+
+.mcsprite-honeycomb {
+  background-position: -96px -608px;
+}
+
+.mcsprite-honeycomb_block {
+  background-position: -128px -608px;
+}
+
+.mcsprite-hopper {
+  background-position: -160px -608px;
+}
+
+.mcsprite-horn {
+  background-position: -192px -608px;
+}
+
+.mcsprite-horn_coral {
+  background-position: -224px -608px;
+}
+
+.mcsprite-horn_coral_block {
+  background-position: -256px -608px;
+}
+
+.mcsprite-horn_coral_fan {
+  background-position: -288px -608px;
+}
+
+.mcsprite-horned_sheep_spawn_egg {
+  background-position: -320px -608px;
+}
+
+.mcsprite-horse_saddle {
+  background-position: -352px -608px;
+}
+
+.mcsprite-horse_spawn_egg {
+  background-position: -384px -608px;
+}
+
+.mcsprite-host_armor_trim {
+  background-position: -416px -608px;
+}
+
+.mcsprite-howl_pottery_sherd {
+  background-position: -448px -608px;
+}
+
+.mcsprite-husk_spawn_egg {
+  background-position: -480px -608px;
+}
+
+.mcsprite-ice {
+  background-position: -512px -608px;
+}
+
+.mcsprite-initialized_nether_reactor_core {
+  background-position: -544px -608px;
+}
+
+.mcsprite-ink_sac {
+  background-position: -576px -608px;
+}
+
+.mcsprite-inverted_daylight_detector {
+  background-position: -608px -608px;
+}
+
+.mcsprite-invisible_bedrock {
+  background-position: -640px -608px;
+}
+
+.mcsprite-iron_axe {
+  background-position: -672px -608px;
+}
+
+.mcsprite-iron_bars {
+  background-position: -704px -608px;
+}
+
+.mcsprite-iron_boots {
+  background-position: -736px -608px;
+}
+
+.mcsprite-iron_chestplate {
+  background-position: -768px -608px;
+}
+
+.mcsprite-iron_door {
+  background-position: -800px -608px;
+}
+
+.mcsprite-iron_golem_spawn_egg {
+  background-position: -832px -608px;
+}
+
+.mcsprite-iron_helmet {
+  background-position: -864px -608px;
+}
+
+.mcsprite-iron_hoe {
+  background-position: -896px -608px;
+}
+
+.mcsprite-iron_horse_armor {
+  background-position: -928px -608px;
+}
+
+.mcsprite-iron_ingot {
+  background-position: -960px -608px;
+}
+
+.mcsprite-iron_leggings {
+  background-position: -992px -608px;
+}
+
+.mcsprite-iron_nugget {
+  background-position: -1024px -608px;
+}
+
+.mcsprite-iron_ore {
+  background-position: -1056px -608px;
+}
+
+.mcsprite-iron_pickaxe {
+  background-position: -1088px -608px;
+}
+
+.mcsprite-iron_shovel {
+  background-position: -1120px -608px;
+}
+
+.mcsprite-iron_sword {
+  background-position: -1152px -608px;
+}
+
+.mcsprite-iron_trapdoor {
+  background-position: -1184px -608px;
+}
+
+.mcsprite-iron_trim_chainmail_boots {
+  background-position: -1216px -608px;
+}
+
+.mcsprite-iron_trim_chainmail_chestplate {
+  background-position: -1248px -608px;
+}
+
+.mcsprite-iron_trim_chainmail_helmet {
+  background-position: -1280px -608px;
+}
+
+.mcsprite-iron_trim_chainmail_leggings {
+  background-position: -1312px -608px;
+}
+
+.mcsprite-iron_trim_diamond_boots {
+  background-position: -1344px -608px;
+}
+
+.mcsprite-iron_trim_diamond_chestplate {
+  background-position: -1376px -608px;
+}
+
+.mcsprite-iron_trim_diamond_helmet {
+  background-position: -1408px -608px;
+}
+
+.mcsprite-iron_trim_diamond_leggings {
+  background-position: -1440px -608px;
+}
+
+.mcsprite-iron_trim_golden_boots {
+  background-position: 0 -640px;
+}
+
+.mcsprite-iron_trim_golden_chestplate {
+  background-position: -32px -640px;
+}
+
+.mcsprite-iron_trim_golden_helmet {
+  background-position: -64px -640px;
+}
+
+.mcsprite-iron_trim_golden_leggings {
+  background-position: -96px -640px;
+}
+
+.mcsprite-iron_trim_iron_boots {
+  background-position: -128px -640px;
+}
+
+.mcsprite-iron_trim_iron_chestplate {
+  background-position: -160px -640px;
+}
+
+.mcsprite-iron_trim_iron_leggings {
+  background-position: -192px -640px;
+}
+
+.mcsprite-iron_trim_leather_boots {
+  background-position: -224px -640px;
+}
+
+.mcsprite-iron_trim_leather_cap {
+  background-position: -256px -640px;
+}
+
+.mcsprite-iron_trim_leather_pants {
+  background-position: -288px -640px;
+}
+
+.mcsprite-iron_trim_leather_tunic {
+  background-position: -320px -640px;
+}
+
+.mcsprite-iron_trim_netherite_boots {
+  background-position: -352px -640px;
+}
+
+.mcsprite-iron_trim_netherite_chestplate {
+  background-position: -384px -640px;
+}
+
+.mcsprite-iron_trim_netherite_helmet {
+  background-position: -416px -640px;
+}
+
+.mcsprite-iron_trim_netherite_leggings {
+  background-position: -448px -640px;
+}
+
+.mcsprite-iron_trim_turtle_shell {
+  background-position: -480px -640px;
+}
+
+.mcsprite-item_frame {
+  background-position: -512px -640px;
+}
+
+.mcsprite-jack_olantern {
+  background-position: -544px -640px;
+}
+
+.mcsprite-jigsaw_block {
+  background-position: -576px -640px;
+}
+
+.mcsprite-jukebox {
+  background-position: -608px -640px;
+}
+
+.mcsprite-jungle_boat {
+  background-position: -640px -640px;
+}
+
+.mcsprite-jungle_boat_with_chest {
+  background-position: -672px -640px;
+}
+
+.mcsprite-jungle_button {
+  background-position: -704px -640px;
+}
+
+.mcsprite-jungle_door {
+  background-position: -736px -640px;
+}
+
+.mcsprite-jungle_fence {
+  background-position: -768px -640px;
+}
+
+.mcsprite-jungle_fence_gate {
+  background-position: -800px -640px;
+}
+
+.mcsprite-jungle_hanging_sign {
+  background-position: -832px -640px;
+}
+
+.mcsprite-jungle_leaves {
+  background-position: -864px -640px;
+}
+
+.mcsprite-jungle_log {
+  background-position: -896px -640px;
+}
+
+.mcsprite-jungle_planks {
+  background-position: -928px -640px;
+}
+
+.mcsprite-jungle_pressure_plate {
+  background-position: -960px -640px;
+}
+
+.mcsprite-jungle_sapling {
+  background-position: -992px -640px;
+}
+
+.mcsprite-jungle_sign {
+  background-position: -1024px -640px;
+}
+
+.mcsprite-jungle_slab {
+  background-position: -1056px -640px;
+}
+
+.mcsprite-jungle_stairs {
+  background-position: -1088px -640px;
+}
+
+.mcsprite-jungle_stairs_left {
+  background-position: -1120px -640px;
+}
+
+.mcsprite-jungle_trapdoor {
+  background-position: -1152px -640px;
+}
+
+.mcsprite-jungle_wood {
+  background-position: -1184px -640px;
+}
+
+.mcsprite-kelp {
+  background-position: -1216px -640px;
+}
+
+.mcsprite-knowledge_book {
+  background-position: -1248px -640px;
+}
+
+.mcsprite-lab_table {
+  background-position: -1280px -640px;
+}
+
+.mcsprite-ladder {
+  background-position: -1312px -640px;
+}
+
+.mcsprite-lantern {
+  background-position: -1344px -640px;
+}
+
+.mcsprite-lapis_lazuli {
+  background-position: -1376px -640px;
+}
+
+.mcsprite-lapis_lazuli_ore {
+  background-position: -1408px -640px;
+}
+
+.mcsprite-lapis_trim_chainmail_boots {
+  background-position: -1440px -640px;
+}
+
+.mcsprite-lapis_trim_chainmail_chestplate {
+  background-position: 0 -672px;
+}
+
+.mcsprite-lapis_trim_chainmail_helmet {
+  background-position: -32px -672px;
+}
+
+.mcsprite-lapis_trim_chainmail_leggings {
+  background-position: -64px -672px;
+}
+
+.mcsprite-lapis_trim_diamond_boots {
+  background-position: -96px -672px;
+}
+
+.mcsprite-lapis_trim_diamond_chestplate {
+  background-position: -128px -672px;
+}
+
+.mcsprite-lapis_trim_diamond_helmet {
+  background-position: -160px -672px;
+}
+
+.mcsprite-lapis_trim_diamond_leggings {
+  background-position: -192px -672px;
+}
+
+.mcsprite-lapis_trim_golden_boots {
+  background-position: -224px -672px;
+}
+
+.mcsprite-lapis_trim_golden_chestplate {
+  background-position: -256px -672px;
+}
+
+.mcsprite-lapis_trim_golden_helmet {
+  background-position: -288px -672px;
+}
+
+.mcsprite-lapis_trim_golden_leggings {
+  background-position: -320px -672px;
+}
+
+.mcsprite-lapis_trim_iron_boots {
+  background-position: -352px -672px;
+}
+
+.mcsprite-lapis_trim_iron_chestplate {
+  background-position: -384px -672px;
+}
+
+.mcsprite-lapis_trim_iron_helmet {
+  background-position: -416px -672px;
+}
+
+.mcsprite-lapis_trim_iron_leggings {
+  background-position: -448px -672px;
+}
+
+.mcsprite-lapis_trim_leather_boots {
+  background-position: -480px -672px;
+}
+
+.mcsprite-lapis_trim_leather_cap {
+  background-position: -512px -672px;
+}
+
+.mcsprite-lapis_trim_leather_pants {
+  background-position: -544px -672px;
+}
+
+.mcsprite-lapis_trim_leather_tunic {
+  background-position: -576px -672px;
+}
+
+.mcsprite-lapis_trim_netherite_boots {
+  background-position: -608px -672px;
+}
+
+.mcsprite-lapis_trim_netherite_chestplate {
+  background-position: -640px -672px;
+}
+
+.mcsprite-lapis_trim_netherite_helmet {
+  background-position: -672px -672px;
+}
+
+.mcsprite-lapis_trim_netherite_leggings {
+  background-position: -704px -672px;
+}
+
+.mcsprite-lapis_trim_turtle_shell {
+  background-position: -736px -672px;
+}
+
+.mcsprite-large_amethyst_bud {
+  background-position: -768px -672px;
+}
+
+.mcsprite-large_fern {
+  background-position: -800px -672px;
+}
+
+.mcsprite-lava_block {
+  background-position: -832px -672px;
+}
+
+.mcsprite-lava_bucket {
+  background-position: -864px -672px;
+}
+
+.mcsprite-lead {
+  background-position: -896px -672px;
+}
+
+.mcsprite-leather {
+  background-position: -928px -672px;
+}
+
+.mcsprite-leather_boots {
+  background-position: -960px -672px;
+}
+
+.mcsprite-leather_boots_black {
+  background-position: -992px -672px;
+}
+
+.mcsprite-leather_boots_blue {
+  background-position: -1024px -672px;
+}
+
+.mcsprite-leather_boots_cyan {
+  background-position: -1056px -672px;
+}
+
+.mcsprite-leather_boots_gray {
+  background-position: -1088px -672px;
+}
+
+.mcsprite-leather_boots_green {
+  background-position: -1120px -672px;
+}
+
+.mcsprite-leather_boots_light_blue {
+  background-position: -1152px -672px;
+}
+
+.mcsprite-leather_boots_light_gray {
+  background-position: -1184px -672px;
+}
+
+.mcsprite-leather_boots_lime {
+  background-position: -1216px -672px;
+}
+
+.mcsprite-leather_boots_magenta {
+  background-position: -1248px -672px;
+}
+
+.mcsprite-leather_boots_orange {
+  background-position: -1280px -672px;
+}
+
+.mcsprite-leather_boots_pink {
+  background-position: -1312px -672px;
+}
+
+.mcsprite-leather_boots_purple {
+  background-position: -1344px -672px;
+}
+
+.mcsprite-leather_boots_red {
+  background-position: -1376px -672px;
+}
+
+.mcsprite-leather_boots_white {
+  background-position: -1408px -672px;
+}
+
+.mcsprite-leather_boots_yellow {
+  background-position: -1440px -672px;
+}
+
+.mcsprite-leather_cap {
+  background-position: 0 -704px;
+}
+
+.mcsprite-leather_cap_black {
+  background-position: -32px -704px;
+}
+
+.mcsprite-leather_cap_blue {
+  background-position: -64px -704px;
+}
+
+.mcsprite-leather_cap_cyan {
+  background-position: -96px -704px;
+}
+
+.mcsprite-leather_cap_gray {
+  background-position: -128px -704px;
+}
+
+.mcsprite-leather_cap_green {
+  background-position: -160px -704px;
+}
+
+.mcsprite-leather_cap_light_blue {
+  background-position: -192px -704px;
+}
+
+.mcsprite-leather_cap_light_gray {
+  background-position: -224px -704px;
+}
+
+.mcsprite-leather_cap_lime {
+  background-position: -256px -704px;
+}
+
+.mcsprite-leather_cap_magenta {
+  background-position: -288px -704px;
+}
+
+.mcsprite-leather_cap_orange {
+  background-position: -320px -704px;
+}
+
+.mcsprite-leather_cap_pink {
+  background-position: -352px -704px;
+}
+
+.mcsprite-leather_cap_purple {
+  background-position: -384px -704px;
+}
+
+.mcsprite-leather_cap_red {
+  background-position: -416px -704px;
+}
+
+.mcsprite-leather_cap_white {
+  background-position: -448px -704px;
+}
+
+.mcsprite-leather_cap_yellow {
+  background-position: -480px -704px;
+}
+
+.mcsprite-leather_horse_armor {
+  background-position: -512px -704px;
+}
+
+.mcsprite-leather_pants {
+  background-position: -544px -704px;
+}
+
+.mcsprite-leather_pants_black {
+  background-position: -576px -704px;
+}
+
+.mcsprite-leather_pants_blue {
+  background-position: -608px -704px;
+}
+
+.mcsprite-leather_pants_cyan {
+  background-position: -640px -704px;
+}
+
+.mcsprite-leather_pants_gray {
+  background-position: -672px -704px;
+}
+
+.mcsprite-leather_pants_green {
+  background-position: -704px -704px;
+}
+
+.mcsprite-leather_pants_light_blue {
+  background-position: -736px -704px;
+}
+
+.mcsprite-leather_pants_light_gray {
+  background-position: -768px -704px;
+}
+
+.mcsprite-leather_pants_lime {
+  background-position: -800px -704px;
+}
+
+.mcsprite-leather_pants_magenta {
+  background-position: -832px -704px;
+}
+
+.mcsprite-leather_pants_orange {
+  background-position: -864px -704px;
+}
+
+.mcsprite-leather_pants_pink {
+  background-position: -896px -704px;
+}
+
+.mcsprite-leather_pants_purple {
+  background-position: -928px -704px;
+}
+
+.mcsprite-leather_pants_red {
+  background-position: -960px -704px;
+}
+
+.mcsprite-leather_pants_white {
+  background-position: -992px -704px;
+}
+
+.mcsprite-leather_pants_yellow {
+  background-position: -1024px -704px;
+}
+
+.mcsprite-leather_tunic {
+  background-position: -1056px -704px;
+}
+
+.mcsprite-leather_tunic_black {
+  background-position: -1088px -704px;
+}
+
+.mcsprite-leather_tunic_blue {
+  background-position: -1120px -704px;
+}
+
+.mcsprite-leather_tunic_cyan {
+  background-position: -1152px -704px;
+}
+
+.mcsprite-leather_tunic_gray {
+  background-position: -1184px -704px;
+}
+
+.mcsprite-leather_tunic_green {
+  background-position: -1216px -704px;
+}
+
+.mcsprite-leather_tunic_light_blue {
+  background-position: -1248px -704px;
+}
+
+.mcsprite-leather_tunic_light_gray {
+  background-position: -1280px -704px;
+}
+
+.mcsprite-leather_tunic_lime {
+  background-position: -1312px -704px;
+}
+
+.mcsprite-leather_tunic_magenta {
+  background-position: -1344px -704px;
+}
+
+.mcsprite-leather_tunic_orange {
+  background-position: -1376px -704px;
+}
+
+.mcsprite-leather_tunic_pink {
+  background-position: -1408px -704px;
+}
+
+.mcsprite-leather_tunic_purple {
+  background-position: -1440px -704px;
+}
+
+.mcsprite-leather_tunic_red {
+  background-position: 0 -736px;
+}
+
+.mcsprite-leather_tunic_white {
+  background-position: -32px -736px;
+}
+
+.mcsprite-leather_tunic_yellow {
+  background-position: -64px -736px;
+}
+
+.mcsprite-lectern {
+  background-position: -96px -736px;
+}
+
+.mcsprite-lever {
+  background-position: -128px -736px;
+}
+
+.mcsprite-light_0 {
+  background-position: -160px -736px;
+}
+
+.mcsprite-light_1 {
+  background-position: -192px -736px;
+}
+
+.mcsprite-light_10 {
+  background-position: -224px -736px;
+}
+
+.mcsprite-light_11 {
+  background-position: -256px -736px;
+}
+
+.mcsprite-light_12 {
+  background-position: -288px -736px;
+}
+
+.mcsprite-light_13 {
+  background-position: -320px -736px;
+}
+
+.mcsprite-light_14 {
+  background-position: -352px -736px;
+}
+
+.mcsprite-light_15 {
+  background-position: -384px -736px;
+}
+
+.mcsprite-light_2 {
+  background-position: -416px -736px;
+}
+
+.mcsprite-light_3 {
+  background-position: -448px -736px;
+}
+
+.mcsprite-light_4 {
+  background-position: -480px -736px;
+}
+
+.mcsprite-light_5 {
+  background-position: -512px -736px;
+}
+
+.mcsprite-light_6 {
+  background-position: -544px -736px;
+}
+
+.mcsprite-light_7 {
+  background-position: -576px -736px;
+}
+
+.mcsprite-light_8 {
+  background-position: -608px -736px;
+}
+
+.mcsprite-light_9 {
+  background-position: -640px -736px;
+}
+
+.mcsprite-light_block_0 {
+  background-position: -672px -736px;
+}
+
+.mcsprite-light_block_1 {
+  background-position: -704px -736px;
+}
+
+.mcsprite-light_block_10 {
+  background-position: -736px -736px;
+}
+
+.mcsprite-light_block_11 {
+  background-position: -768px -736px;
+}
+
+.mcsprite-light_block_12 {
+  background-position: -800px -736px;
+}
+
+.mcsprite-light_block_13 {
+  background-position: -832px -736px;
+}
+
+.mcsprite-light_block_14 {
+  background-position: -864px -736px;
+}
+
+.mcsprite-light_block_15 {
+  background-position: -896px -736px;
+}
+
+.mcsprite-light_block_2 {
+  background-position: -928px -736px;
+}
+
+.mcsprite-light_block_3 {
+  background-position: -960px -736px;
+}
+
+.mcsprite-light_block_4 {
+  background-position: -992px -736px;
+}
+
+.mcsprite-light_block_5 {
+  background-position: -1024px -736px;
+}
+
+.mcsprite-light_block_6 {
+  background-position: -1056px -736px;
+}
+
+.mcsprite-light_block_7 {
+  background-position: -1088px -736px;
+}
+
+.mcsprite-light_block_8 {
+  background-position: -1120px -736px;
+}
+
+.mcsprite-light_block_9 {
+  background-position: -1152px -736px;
+}
+
+.mcsprite-light_blue_banner {
+  background-position: -1184px -736px;
+}
+
+.mcsprite-light_blue_bed {
+  background-position: -1216px -736px;
+}
+
+.mcsprite-light_blue_candle {
+  background-position: -1248px -736px;
+}
+
+.mcsprite-light_blue_carpet {
+  background-position: -1280px -736px;
+}
+
+.mcsprite-light_blue_concrete {
+  background-position: -1312px -736px;
+}
+
+.mcsprite-light_blue_concrete_powder {
+  background-position: -1344px -736px;
+}
+
+.mcsprite-light_blue_dye {
+  background-position: -1376px -736px;
+}
+
+.mcsprite-light_blue_firework_star {
+  background-position: -1408px -736px;
+}
+
+.mcsprite-light_blue_glazed_terracotta {
+  background-position: -1440px -736px;
+}
+
+.mcsprite-light_blue_shield {
+  background-position: 0 -768px;
+}
+
+.mcsprite-light_blue_shulker_box {
+  background-position: -32px -768px;
+}
+
+.mcsprite-light_blue_stained_glass {
+  background-position: -64px -768px;
+}
+
+.mcsprite-light_blue_stained_glass_pane {
+  background-position: -96px -768px;
+}
+
+.mcsprite-light_blue_terracotta {
+  background-position: -128px -768px;
+}
+
+.mcsprite-light_blue_tinted_glass {
+  background-position: -160px -768px;
+}
+
+.mcsprite-light_blue_tinted_glass_pane {
+  background-position: -192px -768px;
+}
+
+.mcsprite-light_blue_wood_planks {
+  background-position: -224px -768px;
+}
+
+.mcsprite-light_blue_wool {
+  background-position: -256px -768px;
+}
+
+.mcsprite-light_gray_banner {
+  background-position: -288px -768px;
+}
+
+.mcsprite-light_gray_bed {
+  background-position: -320px -768px;
+}
+
+.mcsprite-light_gray_candle {
+  background-position: -352px -768px;
+}
+
+.mcsprite-light_gray_carpet {
+  background-position: -384px -768px;
+}
+
+.mcsprite-light_gray_concrete {
+  background-position: -416px -768px;
+}
+
+.mcsprite-light_gray_concrete_powder {
+  background-position: -448px -768px;
+}
+
+.mcsprite-light_gray_dye {
+  background-position: -480px -768px;
+}
+
+.mcsprite-light_gray_firework_star {
+  background-position: -512px -768px;
+}
+
+.mcsprite-light_gray_glazed_terracotta {
+  background-position: -544px -768px;
+}
+
+.mcsprite-light_gray_shield {
+  background-position: -576px -768px;
+}
+
+.mcsprite-light_gray_shulker_box {
+  background-position: -608px -768px;
+}
+
+.mcsprite-light_gray_stained_glass {
+  background-position: -640px -768px;
+}
+
+.mcsprite-light_gray_stained_glass_pane {
+  background-position: -672px -768px;
+}
+
+.mcsprite-light_gray_terracotta {
+  background-position: -704px -768px;
+}
+
+.mcsprite-light_gray_tinted_glass {
+  background-position: -736px -768px;
+}
+
+.mcsprite-light_gray_tinted_glass_pane {
+  background-position: -768px -768px;
+}
+
+.mcsprite-light_gray_wood_planks {
+  background-position: -800px -768px;
+}
+
+.mcsprite-light_gray_wool {
+  background-position: -832px -768px;
+}
+
+.mcsprite-light_negative {
+  background-position: -864px -768px;
+}
+
+.mcsprite-light_weighted_pressure_plate {
+  background-position: -896px -768px;
+}
+
+.mcsprite-lightning_rod {
+  background-position: -928px -768px;
+}
+
+.mcsprite-lilac {
+  background-position: -960px -768px;
+}
+
+.mcsprite-lily_of_the_valley {
+  background-position: -992px -768px;
+}
+
+.mcsprite-lily_pad {
+  background-position: -1024px -768px;
+}
+
+.mcsprite-lime_banner {
+  background-position: -1056px -768px;
+}
+
+.mcsprite-lime_bed {
+  background-position: -1088px -768px;
+}
+
+.mcsprite-lime_candle {
+  background-position: -1120px -768px;
+}
+
+.mcsprite-lime_carpet {
+  background-position: -1152px -768px;
+}
+
+.mcsprite-lime_concrete {
+  background-position: -1184px -768px;
+}
+
+.mcsprite-lime_concrete_powder {
+  background-position: -1216px -768px;
+}
+
+.mcsprite-lime_dye {
+  background-position: -1248px -768px;
+}
+
+.mcsprite-lime_firework_star {
+  background-position: -1280px -768px;
+}
+
+.mcsprite-lime_glazed_terracotta {
+  background-position: -1312px -768px;
+}
+
+.mcsprite-lime_shield {
+  background-position: -1344px -768px;
+}
+
+.mcsprite-lime_shulker_box {
+  background-position: -1376px -768px;
+}
+
+.mcsprite-lime_stained_glass {
+  background-position: -1408px -768px;
+}
+
+.mcsprite-lime_stained_glass_pane {
+  background-position: -1440px -768px;
+}
+
+.mcsprite-lime_terracotta {
+  background-position: 0 -800px;
+}
+
+.mcsprite-lime_tinted_glass {
+  background-position: -32px -800px;
+}
+
+.mcsprite-lime_tinted_glass_pane {
+  background-position: -64px -800px;
+}
+
+.mcsprite-lime_wood_planks {
+  background-position: -96px -800px;
+}
+
+.mcsprite-lime_wool {
+  background-position: -128px -800px;
+}
+
+.mcsprite-lingering_potion_of_decay {
+  background-position: -160px -800px;
+}
+
+.mcsprite-lingering_potion_of_fire_resistance {
+  background-position: -192px -800px;
+}
+
+.mcsprite-lingering_potion_of_harming {
+  background-position: -224px -800px;
+}
+
+.mcsprite-lingering_potion_of_healing {
+  background-position: -256px -800px;
+}
+
+.mcsprite-lingering_potion_of_invisibility {
+  background-position: -288px -800px;
+}
+
+.mcsprite-lingering_potion_of_leaping {
+  background-position: -320px -800px;
+}
+
+.mcsprite-lingering_potion_of_levitation {
+  background-position: -352px -800px;
+}
+
+.mcsprite-lingering_potion_of_luck {
+  background-position: -384px -800px;
+}
+
+.mcsprite-lingering_potion_of_night_vision {
+  background-position: -416px -800px;
+}
+
+.mcsprite-lingering_potion_of_poison {
+  background-position: -448px -800px;
+}
+
+.mcsprite-lingering_potion_of_regeneration {
+  background-position: -480px -800px;
+}
+
+.mcsprite-lingering_potion_of_slow_falling {
+  background-position: -512px -800px;
+}
+
+.mcsprite-lingering_potion_of_slowness {
+  background-position: -544px -800px;
+}
+
+.mcsprite-lingering_potion_of_strength {
+  background-position: -576px -800px;
+}
+
+.mcsprite-lingering_potion_of_swiftness {
+  background-position: -608px -800px;
+}
+
+.mcsprite-lingering_potion_of_the_turtle_master {
+  background-position: -640px -800px;
+}
+
+.mcsprite-lingering_potion_of_water_breathing {
+  background-position: -672px -800px;
+}
+
+.mcsprite-lingering_potion_of_weakness {
+  background-position: -704px -800px;
+}
+
+.mcsprite-lingering_water_bottle {
+  background-position: -736px -800px;
+}
+
+.mcsprite-lit_redstone_lamp {
+  background-position: -768px -800px;
+}
+
+.mcsprite-lit_redstone_lamp_post_flip {
+  background-position: -800px -800px;
+}
+
+.mcsprite-lit_redstone_ore {
+  background-position: -832px -800px;
+}
+
+.mcsprite-llama_spawn_egg {
+  background-position: -864px -800px;
+}
+
+.mcsprite-locked_map {
+  background-position: -896px -800px;
+}
+
+.mcsprite-lodestone {
+  background-position: -928px -800px;
+}
+
+.mcsprite-lodestone_compass {
+  background-position: -960px -800px;
+}
+
+.mcsprite-loom {
+  background-position: -992px -800px;
+}
+
+.mcsprite-magenta_banner {
+  background-position: -1024px -800px;
+}
+
+.mcsprite-magenta_bed {
+  background-position: -1056px -800px;
+}
+
+.mcsprite-magenta_candle {
+  background-position: -1088px -800px;
+}
+
+.mcsprite-magenta_carpet {
+  background-position: -1120px -800px;
+}
+
+.mcsprite-magenta_concrete {
+  background-position: -1152px -800px;
+}
+
+.mcsprite-magenta_concrete_powder {
+  background-position: -1184px -800px;
+}
+
+.mcsprite-magenta_dye {
+  background-position: -1216px -800px;
+}
+
+.mcsprite-magenta_firework_star {
+  background-position: -1248px -800px;
+}
+
+.mcsprite-magenta_glazed_terracotta {
+  background-position: -1280px -800px;
+}
+
+.mcsprite-magenta_shield {
+  background-position: -1312px -800px;
+}
+
+.mcsprite-magenta_shulker_box {
+  background-position: -1344px -800px;
+}
+
+.mcsprite-magenta_stained_glass {
+  background-position: -1376px -800px;
+}
+
+.mcsprite-magenta_stained_glass_pane {
+  background-position: -1408px -800px;
+}
+
+.mcsprite-magenta_terracotta {
+  background-position: -1440px -800px;
+}
+
+.mcsprite-magenta_tinted_glass {
+  background-position: 0 -832px;
+}
+
+.mcsprite-magenta_tinted_glass_pane {
+  background-position: -32px -832px;
+}
+
+.mcsprite-magenta_wood_planks {
+  background-position: -64px -832px;
+}
+
+.mcsprite-magenta_wool {
+  background-position: -96px -832px;
+}
+
+.mcsprite-magma_block {
+  background-position: -128px -832px;
+}
+
+.mcsprite-magma_cream {
+  background-position: -160px -832px;
+}
+
+.mcsprite-magma_cube_spawn_egg {
+  background-position: -192px -832px;
+}
+
+.mcsprite-mangrove_boat {
+  background-position: -224px -832px;
+}
+
+.mcsprite-mangrove_boat_with_chest {
+  background-position: -256px -832px;
+}
+
+.mcsprite-mangrove_button {
+  background-position: -288px -832px;
+}
+
+.mcsprite-mangrove_door {
+  background-position: -320px -832px;
+}
+
+.mcsprite-mangrove_fence {
+  background-position: -352px -832px;
+}
+
+.mcsprite-mangrove_fence_gate {
+  background-position: -384px -832px;
+}
+
+.mcsprite-mangrove_hanging_sign {
+  background-position: -416px -832px;
+}
+
+.mcsprite-mangrove_leaves {
+  background-position: -448px -832px;
+}
+
+.mcsprite-mangrove_log {
+  background-position: -480px -832px;
+}
+
+.mcsprite-mangrove_planks {
+  background-position: -512px -832px;
+}
+
+.mcsprite-mangrove_pressure_plate {
+  background-position: -544px -832px;
+}
+
+.mcsprite-mangrove_propagule {
+  background-position: -576px -832px;
+}
+
+.mcsprite-mangrove_roots {
+  background-position: -608px -832px;
+}
+
+.mcsprite-mangrove_sign {
+  background-position: -640px -832px;
+}
+
+.mcsprite-mangrove_slab {
+  background-position: -672px -832px;
+}
+
+.mcsprite-mangrove_stairs {
+  background-position: -704px -832px;
+}
+
+.mcsprite-mangrove_trapdoor {
+  background-position: -736px -832px;
+}
+
+.mcsprite-mangrove_wood {
+  background-position: -768px -832px;
+}
+
+.mcsprite-map {
+  background-position: -800px -832px;
+}
+
+.mcsprite-medium_amethyst_bud {
+  background-position: -832px -832px;
+}
+
+.mcsprite-melon {
+  background-position: -864px -832px;
+}
+
+.mcsprite-melon_seeds {
+  background-position: -896px -832px;
+}
+
+.mcsprite-melon_slice {
+  background-position: -928px -832px;
+}
+
+.mcsprite-metalloid {
+  background-position: -960px -832px;
+}
+
+.mcsprite-mhf_alex {
+  background-position: -992px -832px;
+}
+
+.mcsprite-mhf_arrowdown {
+  background-position: -1024px -832px;
+}
+
+.mcsprite-mhf_arrowleft {
+  background-position: -1056px -832px;
+}
+
+.mcsprite-mhf_arrowright {
+  background-position: -1088px -832px;
+}
+
+.mcsprite-mhf_arrowup {
+  background-position: -1120px -832px;
+}
+
+.mcsprite-mhf_blaze {
+  background-position: -1152px -832px;
+}
+
+.mcsprite-mhf_cactus {
+  background-position: -1184px -832px;
+}
+
+.mcsprite-mhf_cake {
+  background-position: -1216px -832px;
+}
+
+.mcsprite-mhf_cavespider {
+  background-position: -1248px -832px;
+}
+
+.mcsprite-mhf_chest {
+  background-position: -1280px -832px;
+}
+
+.mcsprite-mhf_chicken {
+  background-position: -1312px -832px;
+}
+
+.mcsprite-mhf_coconutb {
+  background-position: -1344px -832px;
+}
+
+.mcsprite-mhf_coconutg {
+  background-position: -1376px -832px;
+}
+
+.mcsprite-mhf_cow {
+  background-position: -1408px -832px;
+}
+
+.mcsprite-mhf_enderman {
+  background-position: -1440px -832px;
+}
+
+.mcsprite-mhf_exclamation {
+  background-position: 0 -864px;
+}
+
+.mcsprite-mhf_ghast {
+  background-position: -32px -864px;
+}
+
+.mcsprite-mhf_golem {
+  background-position: -64px -864px;
+}
+
+.mcsprite-mhf_herobrine {
+  background-position: -96px -864px;
+}
+
+.mcsprite-mhf_lavaslime {
+  background-position: -128px -864px;
+}
+
+.mcsprite-mhf_melon {
+  background-position: -160px -864px;
+}
+
+.mcsprite-mhf_mushroomcow {
+  background-position: -192px -864px;
+}
+
+.mcsprite-mhf_oaklog {
+  background-position: -224px -864px;
+}
+
+.mcsprite-mhf_ocelot {
+  background-position: -256px -864px;
+}
+
+.mcsprite-mhf_pig {
+  background-position: -288px -864px;
+}
+
+.mcsprite-mhf_pigzombie {
+  background-position: -320px -864px;
+}
+
+.mcsprite-mhf_present1 {
+  background-position: -352px -864px;
+}
+
+.mcsprite-mhf_present2 {
+  background-position: -384px -864px;
+}
+
+.mcsprite-mhf_pumpkin {
+  background-position: -416px -864px;
+}
+
+.mcsprite-mhf_question {
+  background-position: -448px -864px;
+}
+
+.mcsprite-mhf_sheep {
+  background-position: -480px -864px;
+}
+
+.mcsprite-mhf_skeleton {
+  background-position: -512px -864px;
+}
+
+.mcsprite-mhf_slime {
+  background-position: -544px -864px;
+}
+
+.mcsprite-mhf_spider {
+  background-position: -576px -864px;
+}
+
+.mcsprite-mhf_squid {
+  background-position: -608px -864px;
+}
+
+.mcsprite-mhf_tnt {
+  background-position: -640px -864px;
+}
+
+.mcsprite-mhf_tnt2 {
+  background-position: -672px -864px;
+}
+
+.mcsprite-mhf_villager {
+  background-position: -704px -864px;
+}
+
+.mcsprite-mhf_wskeleton {
+  background-position: -736px -864px;
+}
+
+.mcsprite-mhf_zombie {
+  background-position: -768px -864px;
+}
+
+.mcsprite-milk_bucket {
+  background-position: -800px -864px;
+}
+
+.mcsprite-minecart {
+  background-position: -832px -864px;
+}
+
+.mcsprite-minecart_with_chest {
+  background-position: -864px -864px;
+}
+
+.mcsprite-minecart_with_command_block {
+  background-position: -896px -864px;
+}
+
+.mcsprite-minecart_with_furnace {
+  background-position: -928px -864px;
+}
+
+.mcsprite-minecart_with_hopper {
+  background-position: -960px -864px;
+}
+
+.mcsprite-minecart_with_tnt {
+  background-position: -992px -864px;
+}
+
+.mcsprite-miner_pottery_sherd {
+  background-position: -1024px -864px;
+}
+
+.mcsprite-monster_spawner {
+  background-position: -1056px -864px;
+}
+
+.mcsprite-moobloom_spawn_egg {
+  background-position: -1088px -864px;
+}
+
+.mcsprite-moon_cow_spawn_egg {
+  background-position: -1120px -864px;
+}
+
+.mcsprite-mooshroom_spawn_egg {
+  background-position: -1152px -864px;
+}
+
+.mcsprite-moss_block {
+  background-position: -1184px -864px;
+}
+
+.mcsprite-moss_carpet {
+  background-position: -1216px -864px;
+}
+
+.mcsprite-moss_stone {
+  background-position: -1248px -864px;
+}
+
+.mcsprite-mossy_cobblestone {
+  background-position: -1280px -864px;
+}
+
+.mcsprite-mossy_cobblestone_slab {
+  background-position: -1312px -864px;
+}
+
+.mcsprite-mossy_cobblestone_stairs {
+  background-position: -1344px -864px;
+}
+
+.mcsprite-mossy_cobblestone_wall {
+  background-position: -1376px -864px;
+}
+
+.mcsprite-mossy_stone_brick_slab {
+  background-position: -1408px -864px;
+}
+
+.mcsprite-mossy_stone_brick_stairs {
+  background-position: -1440px -864px;
+}
+
+.mcsprite-mossy_stone_brick_wall {
+  background-position: 0 -896px;
+}
+
+.mcsprite-mossy_stone_bricks {
+  background-position: -32px -896px;
+}
+
+.mcsprite-mourner_pottery_sherd {
+  background-position: -64px -896px;
+}
+
+.mcsprite-mule_spawn_egg {
+  background-position: -96px -896px;
+}
+
+.mcsprite-mushroom_block {
+  background-position: -128px -896px;
+}
+
+.mcsprite-mushroom_stem {
+  background-position: -160px -896px;
+}
+
+.mcsprite-mushroom_stew {
+  background-position: -192px -896px;
+}
+
+.mcsprite-music_disc_11 {
+  background-position: -224px -896px;
+}
+
+.mcsprite-music_disc_13 {
+  background-position: -256px -896px;
+}
+
+.mcsprite-music_disc_5 {
+  background-position: -288px -896px;
+}
+
+.mcsprite-music_disc_blocks {
+  background-position: -320px -896px;
+}
+
+.mcsprite-music_disc_cat {
+  background-position: -352px -896px;
+}
+
+.mcsprite-music_disc_chirp {
+  background-position: -384px -896px;
+}
+
+.mcsprite-music_disc_far {
+  background-position: -416px -896px;
+}
+
+.mcsprite-music_disc_mall {
+  background-position: -448px -896px;
+}
+
+.mcsprite-music_disc_mellohi {
+  background-position: -480px -896px;
+}
+
+.mcsprite-music_disc_otherside {
+  background-position: -512px -896px;
+}
+
+.mcsprite-music_disc_pigstep {
+  background-position: -544px -896px;
+}
+
+.mcsprite-music_disc_relic {
+  background-position: -576px -896px;
+}
+
+.mcsprite-music_disc_stal {
+  background-position: -608px -896px;
+}
+
+.mcsprite-music_disc_strad {
+  background-position: -640px -896px;
+}
+
+.mcsprite-music_disc_wait {
+  background-position: -672px -896px;
+}
+
+.mcsprite-music_disc_ward {
+  background-position: -704px -896px;
+}
+
+.mcsprite-mycelium {
+  background-position: -736px -896px;
+}
+
+.mcsprite-name_tag {
+  background-position: -768px -896px;
+}
+
+.mcsprite-nautilus_shell {
+  background-position: -800px -896px;
+}
+
+.mcsprite-nether_brick {
+  background-position: -832px -896px;
+}
+
+.mcsprite-nether_brick_fence {
+  background-position: -864px -896px;
+}
+
+.mcsprite-nether_brick_slab {
+  background-position: -896px -896px;
+}
+
+.mcsprite-nether_brick_stairs {
+  background-position: -928px -896px;
+}
+
+.mcsprite-nether_brick_stairs_left {
+  background-position: -960px -896px;
+}
+
+.mcsprite-nether_brick_wall {
+  background-position: -992px -896px;
+}
+
+.mcsprite-nether_bricks {
+  background-position: -1024px -896px;
+}
+
+.mcsprite-nether_gold_ore {
+  background-position: -1056px -896px;
+}
+
+.mcsprite-nether_portal {
+  background-position: -1088px -896px;
+}
+
+.mcsprite-nether_quartz {
+  background-position: -1120px -896px;
+}
+
+.mcsprite-nether_quartz_ore {
+  background-position: -1152px -896px;
+}
+
+.mcsprite-nether_sprouts {
+  background-position: -1184px -896px;
+}
+
+.mcsprite-nether_star {
+  background-position: -1216px -896px;
+}
+
+.mcsprite-nether_wart {
+  background-position: -1248px -896px;
+}
+
+.mcsprite-nether_wart_block {
+  background-position: -1280px -896px;
+}
+
+.mcsprite-netherite_axe {
+  background-position: -1312px -896px;
+}
+
+.mcsprite-netherite_boots {
+  background-position: -1344px -896px;
+}
+
+.mcsprite-netherite_chestplate {
+  background-position: -1376px -896px;
+}
+
+.mcsprite-netherite_helmet {
+  background-position: -1408px -896px;
+}
+
+.mcsprite-netherite_hoe {
+  background-position: -1440px -896px;
+}
+
+.mcsprite-netherite_ingot {
+  background-position: 0 -928px;
+}
+
+.mcsprite-netherite_leggings {
+  background-position: -32px -928px;
+}
+
+.mcsprite-netherite_pickaxe {
+  background-position: -64px -928px;
+}
+
+.mcsprite-netherite_scrap {
+  background-position: -96px -928px;
+}
+
+.mcsprite-netherite_shovel {
+  background-position: -128px -928px;
+}
+
+.mcsprite-netherite_sword {
+  background-position: -160px -928px;
+}
+
+.mcsprite-netherite_trim_chainmail_boots {
+  background-position: -192px -928px;
+}
+
+.mcsprite-netherite_trim_chainmail_chestplate {
+  background-position: -224px -928px;
+}
+
+.mcsprite-netherite_trim_chainmail_helmet {
+  background-position: -256px -928px;
+}
+
+.mcsprite-netherite_trim_chainmail_leggings {
+  background-position: -288px -928px;
+}
+
+.mcsprite-netherite_trim_diamond_boots {
+  background-position: -320px -928px;
+}
+
+.mcsprite-netherite_trim_diamond_chestplate {
+  background-position: -352px -928px;
+}
+
+.mcsprite-netherite_trim_diamond_helmet {
+  background-position: -384px -928px;
+}
+
+.mcsprite-netherite_trim_diamond_leggings {
+  background-position: -416px -928px;
+}
+
+.mcsprite-netherite_trim_golden_boots {
+  background-position: -448px -928px;
+}
+
+.mcsprite-netherite_trim_golden_chestplate {
+  background-position: -480px -928px;
+}
+
+.mcsprite-netherite_trim_golden_helmet {
+  background-position: -512px -928px;
+}
+
+.mcsprite-netherite_trim_golden_leggings {
+  background-position: -544px -928px;
+}
+
+.mcsprite-netherite_trim_iron_boots {
+  background-position: -576px -928px;
+}
+
+.mcsprite-netherite_trim_iron_chestplate {
+  background-position: -608px -928px;
+}
+
+.mcsprite-netherite_trim_iron_helmet {
+  background-position: -640px -928px;
+}
+
+.mcsprite-netherite_trim_iron_leggings {
+  background-position: -672px -928px;
+}
+
+.mcsprite-netherite_trim_leather_boots {
+  background-position: -704px -928px;
+}
+
+.mcsprite-netherite_trim_leather_cap {
+  background-position: -736px -928px;
+}
+
+.mcsprite-netherite_trim_leather_pants {
+  background-position: -768px -928px;
+}
+
+.mcsprite-netherite_trim_leather_tunic {
+  background-position: -800px -928px;
+}
+
+.mcsprite-netherite_trim_netherite_boots {
+  background-position: -832px -928px;
+}
+
+.mcsprite-netherite_trim_netherite_chestplate {
+  background-position: -864px -928px;
+}
+
+.mcsprite-netherite_trim_netherite_helmet {
+  background-position: -896px -928px;
+}
+
+.mcsprite-netherite_trim_netherite_leggings {
+  background-position: -928px -928px;
+}
+
+.mcsprite-netherite_trim_turtle_shell {
+  background-position: -960px -928px;
+}
+
+.mcsprite-netherite_upgrade {
+  background-position: -992px -928px;
+}
+
+.mcsprite-netherrack {
+  background-position: -1024px -928px;
+}
+
+.mcsprite-note_block {
+  background-position: -1056px -928px;
+}
+
+.mcsprite-oak_boat {
+  background-position: -1088px -928px;
+}
+
+.mcsprite-oak_boat_with_chest {
+  background-position: -1120px -928px;
+}
+
+.mcsprite-oak_button {
+  background-position: -1152px -928px;
+}
+
+.mcsprite-oak_door {
+  background-position: -1184px -928px;
+}
+
+.mcsprite-oak_fence {
+  background-position: -1216px -928px;
+}
+
+.mcsprite-oak_fence_gate {
+  background-position: -1248px -928px;
+}
+
+.mcsprite-oak_hanging_sign {
+  background-position: -1280px -928px;
+}
+
+.mcsprite-oak_leaves {
+  background-position: -1312px -928px;
+}
+
+.mcsprite-oak_log {
+  background-position: -1344px -928px;
+}
+
+.mcsprite-oak_planks {
+  background-position: -1376px -928px;
+}
+
+.mcsprite-oak_pressure_plate {
+  background-position: -1408px -928px;
+}
+
+.mcsprite-oak_sapling {
+  background-position: -1440px -928px;
+}
+
+.mcsprite-oak_sign {
+  background-position: 0 -960px;
+}
+
+.mcsprite-oak_slab {
+  background-position: -32px -960px;
+}
+
+.mcsprite-oak_stairs {
+  background-position: -64px -960px;
+}
+
+.mcsprite-oak_stairs_left {
+  background-position: -96px -960px;
+}
+
+.mcsprite-oak_trapdoor {
+  background-position: -128px -960px;
+}
+
+.mcsprite-oak_wood {
+  background-position: -160px -960px;
+}
+
+.mcsprite-oak_wood_slab {
+  background-position: -192px -960px;
+}
+
+.mcsprite-observer {
+  background-position: -224px -960px;
+}
+
+.mcsprite-obsidian {
+  background-position: -256px -960px;
+}
+
+.mcsprite-ocean_explorer_map {
+  background-position: -288px -960px;
+}
+
+.mcsprite-ocelot_spawn_egg {
+  background-position: -320px -960px;
+}
+
+.mcsprite-ochre_froglight {
+  background-position: -352px -960px;
+}
+
+.mcsprite-ominous_shield {
+  background-position: -384px -960px;
+}
+
+.mcsprite-orange_banner {
+  background-position: -416px -960px;
+}
+
+.mcsprite-orange_bed {
+  background-position: -448px -960px;
+}
+
+.mcsprite-orange_candle {
+  background-position: -480px -960px;
+}
+
+.mcsprite-orange_carpet {
+  background-position: -512px -960px;
+}
+
+.mcsprite-orange_concrete {
+  background-position: -544px -960px;
+}
+
+.mcsprite-orange_concrete_powder {
+  background-position: -576px -960px;
+}
+
+.mcsprite-orange_dye {
+  background-position: -608px -960px;
+}
+
+.mcsprite-orange_firework_star {
+  background-position: -640px -960px;
+}
+
+.mcsprite-orange_glazed_terracotta {
+  background-position: -672px -960px;
+}
+
+.mcsprite-orange_shield {
+  background-position: -704px -960px;
+}
+
+.mcsprite-orange_shulker_box {
+  background-position: -736px -960px;
+}
+
+.mcsprite-orange_stained_glass {
+  background-position: -768px -960px;
+}
+
+.mcsprite-orange_stained_glass_pane {
+  background-position: -800px -960px;
+}
+
+.mcsprite-orange_terracotta {
+  background-position: -832px -960px;
+}
+
+.mcsprite-orange_tinted_glass {
+  background-position: -864px -960px;
+}
+
+.mcsprite-orange_tinted_glass_pane {
+  background-position: -896px -960px;
+}
+
+.mcsprite-orange_tulip {
+  background-position: -928px -960px;
+}
+
+.mcsprite-orange_wood_planks {
+  background-position: -960px -960px;
+}
+
+.mcsprite-orange_wool {
+  background-position: -992px -960px;
+}
+
+.mcsprite-oxeye_daisy {
+  background-position: -1024px -960px;
+}
+
+.mcsprite-oxidized_copper {
+  background-position: -1056px -960px;
+}
+
+.mcsprite-oxidized_copper_bulb {
+  background-position: -1088px -960px;
+}
+
+.mcsprite-oxidized_copper_door {
+  background-position: -1120px -960px;
+}
+
+.mcsprite-oxidized_copper_grate {
+  background-position: -1152px -960px;
+}
+
+.mcsprite-oxidized_copper_trapdoor {
+  background-position: -1184px -960px;
+}
+
+.mcsprite-oxidized_cut_copper {
+  background-position: -1216px -960px;
+}
+
+.mcsprite-oxidized_cut_copper_slab {
+  background-position: -1248px -960px;
+}
+
+.mcsprite-oxidized_cut_copper_stairs {
+  background-position: -1280px -960px;
+}
+
+.mcsprite-packed_ice {
+  background-position: -1312px -960px;
+}
+
+.mcsprite-painting {
+  background-position: -1344px -960px;
+}
+
+.mcsprite-panda_spawn_egg {
+  background-position: -1376px -960px;
+}
+
+.mcsprite-paper {
+  background-position: -1408px -960px;
+}
+
+.mcsprite-parrot_spawn_egg {
+  background-position: -1440px -960px;
+}
+
+.mcsprite-pearlescent_froglight {
+  background-position: 0 -992px;
+}
+
+.mcsprite-peony {
+  background-position: -32px -992px;
+}
+
+.mcsprite-phantom_membrane {
+  background-position: -64px -992px;
+}
+
+.mcsprite-phantom_spawn_egg {
+  background-position: -96px -992px;
+}
+
+.mcsprite-pig_spawn_egg {
+  background-position: -128px -992px;
+}
+
+.mcsprite-piglin_brute_spawn_egg {
+  background-position: -160px -992px;
+}
+
+.mcsprite-piglin_head {
+  background-position: -192px -992px;
+}
+
+.mcsprite-piglin_spawn_egg {
+  background-position: -224px -992px;
+}
+
+.mcsprite-pillager_spawn_egg {
+  background-position: -256px -992px;
+}
+
+.mcsprite-pink_banner {
+  background-position: -288px -992px;
+}
+
+.mcsprite-pink_bed {
+  background-position: -320px -992px;
+}
+
+.mcsprite-pink_candle {
+  background-position: -352px -992px;
+}
+
+.mcsprite-pink_carpet {
+  background-position: -384px -992px;
+}
+
+.mcsprite-pink_concrete {
+  background-position: -416px -992px;
+}
+
+.mcsprite-pink_concrete_powder {
+  background-position: -448px -992px;
+}
+
+.mcsprite-pink_daisy {
+  background-position: -480px -992px;
+}
+
+.mcsprite-pink_dye {
+  background-position: -512px -992px;
+}
+
+.mcsprite-pink_firework_star {
+  background-position: -544px -992px;
+}
+
+.mcsprite-pink_glazed_terracotta {
+  background-position: -576px -992px;
+}
+
+.mcsprite-pink_petals {
+  background-position: -608px -992px;
+}
+
+.mcsprite-pink_shield {
+  background-position: -640px -992px;
+}
+
+.mcsprite-pink_shulker_box {
+  background-position: -672px -992px;
+}
+
+.mcsprite-pink_stained_glass {
+  background-position: -704px -992px;
+}
+
+.mcsprite-pink_stained_glass_pane {
+  background-position: -736px -992px;
+}
+
+.mcsprite-pink_terracotta {
+  background-position: -768px -992px;
+}
+
+.mcsprite-pink_tinted_glass {
+  background-position: -800px -992px;
+}
+
+.mcsprite-pink_tinted_glass_pane {
+  background-position: -832px -992px;
+}
+
+.mcsprite-pink_tulip {
+  background-position: -864px -992px;
+}
+
+.mcsprite-pink_wood_planks {
+  background-position: -896px -992px;
+}
+
+.mcsprite-pink_wool {
+  background-position: -928px -992px;
+}
+
+.mcsprite-piston {
+  background-position: -960px -992px;
+}
+
+.mcsprite-piston_head_model {
+  background-position: -992px -992px;
+}
+
+.mcsprite-pitcher_plant {
+  background-position: -1024px -992px;
+}
+
+.mcsprite-pitcher_pod {
+  background-position: -1056px -992px;
+}
+
+.mcsprite-place_block {
+  background-position: -1088px -992px;
+}
+
+.mcsprite-player_head {
+  background-position: -1120px -992px;
+}
+
+.mcsprite-plenty_pottery_sherd {
+  background-position: -1152px -992px;
+}
+
+.mcsprite-podzol {
+  background-position: -1184px -992px;
+}
+
+.mcsprite-pointed_dripstone {
+  background-position: -1216px -992px;
+}
+
+.mcsprite-poisonous_potato {
+  background-position: -1248px -992px;
+}
+
+.mcsprite-polar_bear_spawn_egg {
+  background-position: -1280px -992px;
+}
+
+.mcsprite-polished_andesite {
+  background-position: -1312px -992px;
+}
+
+.mcsprite-polished_andesite_slab {
+  background-position: -1344px -992px;
+}
+
+.mcsprite-polished_andesite_stairs {
+  background-position: -1376px -992px;
+}
+
+.mcsprite-polished_basalt {
+  background-position: -1408px -992px;
+}
+
+.mcsprite-polished_blackstone {
+  background-position: -1440px -992px;
+}
+
+.mcsprite-polished_blackstone_brick_slab {
+  background-position: 0 -1024px;
+}
+
+.mcsprite-polished_blackstone_brick_stairs {
+  background-position: -32px -1024px;
+}
+
+.mcsprite-polished_blackstone_brick_wall {
+  background-position: -64px -1024px;
+}
+
+.mcsprite-polished_blackstone_bricks {
+  background-position: -96px -1024px;
+}
+
+.mcsprite-polished_blackstone_button {
+  background-position: -128px -1024px;
+}
+
+.mcsprite-polished_blackstone_pressure_plate {
+  background-position: -160px -1024px;
+}
+
+.mcsprite-polished_blackstone_slab {
+  background-position: -192px -1024px;
+}
+
+.mcsprite-polished_blackstone_stairs {
+  background-position: -224px -1024px;
+}
+
+.mcsprite-polished_blackstone_wall {
+  background-position: -256px -1024px;
+}
+
+.mcsprite-polished_deepslate {
+  background-position: -288px -1024px;
+}
+
+.mcsprite-polished_deepslate_slab {
+  background-position: -320px -1024px;
+}
+
+.mcsprite-polished_deepslate_stairs {
+  background-position: -352px -1024px;
+}
+
+.mcsprite-polished_deepslate_wall {
+  background-position: -384px -1024px;
+}
+
+.mcsprite-polished_diorite {
+  background-position: -416px -1024px;
+}
+
+.mcsprite-polished_diorite_slab {
+  background-position: -448px -1024px;
+}
+
+.mcsprite-polished_diorite_stairs {
+  background-position: -480px -1024px;
+}
+
+.mcsprite-polished_granite {
+  background-position: -512px -1024px;
+}
+
+.mcsprite-polished_granite_slab {
+  background-position: -544px -1024px;
+}
+
+.mcsprite-polished_granite_stairs {
+  background-position: -576px -1024px;
+}
+
+.mcsprite-polished_tuff {
+  background-position: -608px -1024px;
+}
+
+.mcsprite-polished_tuff_slab {
+  background-position: -640px -1024px;
+}
+
+.mcsprite-polished_tuff_stairs {
+  background-position: -672px -1024px;
+}
+
+.mcsprite-polished_tuff_wall {
+  background-position: -704px -1024px;
+}
+
+.mcsprite-popped_chorus_fruit {
+  background-position: -736px -1024px;
+}
+
+.mcsprite-poppy {
+  background-position: -768px -1024px;
+}
+
+.mcsprite-portal {
+  background-position: -800px -1024px;
+}
+
+.mcsprite-potato {
+  background-position: -832px -1024px;
+}
+
+.mcsprite-potion_of_decay {
+  background-position: -864px -1024px;
+}
+
+.mcsprite-potion_of_fire_resistance {
+  background-position: -896px -1024px;
+}
+
+.mcsprite-potion_of_harming {
+  background-position: -928px -1024px;
+}
+
+.mcsprite-potion_of_healing {
+  background-position: -960px -1024px;
+}
+
+.mcsprite-potion_of_invisibility {
+  background-position: -992px -1024px;
+}
+
+.mcsprite-potion_of_leaping {
+  background-position: -1024px -1024px;
+}
+
+.mcsprite-potion_of_levitation {
+  background-position: -1056px -1024px;
+}
+
+.mcsprite-potion_of_luck {
+  background-position: -1088px -1024px;
+}
+
+.mcsprite-potion_of_night_vision {
+  background-position: -1120px -1024px;
+}
+
+.mcsprite-potion_of_poison {
+  background-position: -1152px -1024px;
+}
+
+.mcsprite-potion_of_regeneration {
+  background-position: -1184px -1024px;
+}
+
+.mcsprite-potion_of_slow_falling {
+  background-position: -1216px -1024px;
+}
+
+.mcsprite-potion_of_slowness {
+  background-position: -1248px -1024px;
+}
+
+.mcsprite-potion_of_strength {
+  background-position: -1280px -1024px;
+}
+
+.mcsprite-potion_of_swiftness {
+  background-position: -1312px -1024px;
+}
+
+.mcsprite-potion_of_the_turtle_master {
+  background-position: -1344px -1024px;
+}
+
+.mcsprite-potion_of_water_breathing {
+  background-position: -1376px -1024px;
+}
+
+.mcsprite-potion_of_weakness {
+  background-position: -1408px -1024px;
+}
+
+.mcsprite-powder_snow {
+  background-position: -1440px -1024px;
+}
+
+.mcsprite-powder_snow_bucket {
+  background-position: 0 -1056px;
+}
+
+.mcsprite-powered_rail {
+  background-position: -32px -1056px;
+}
+
+.mcsprite-prismarine {
+  background-position: -64px -1056px;
+}
+
+.mcsprite-prismarine_arrow {
+  background-position: -96px -1056px;
+}
+
+.mcsprite-prismarine_brick_slab {
+  background-position: -128px -1056px;
+}
+
+.mcsprite-prismarine_brick_stairs {
+  background-position: -160px -1056px;
+}
+
+.mcsprite-prismarine_brick_stairs_old {
+  background-position: -192px -1056px;
+}
+
+.mcsprite-prismarine_bricks {
+  background-position: -224px -1056px;
+}
+
+.mcsprite-prismarine_bricks_slab {
+  background-position: -256px -1056px;
+}
+
+.mcsprite-prismarine_crystals {
+  background-position: -288px -1056px;
+}
+
+.mcsprite-prismarine_shard {
+  background-position: -320px -1056px;
+}
+
+.mcsprite-prismarine_slab {
+  background-position: -352px -1056px;
+}
+
+.mcsprite-prismarine_stairs {
+  background-position: -384px -1056px;
+}
+
+.mcsprite-prismarine_wall {
+  background-position: -416px -1056px;
+}
+
+.mcsprite-prize_pottery_sherd {
+  background-position: -448px -1056px;
+}
+
+.mcsprite-pufferfish {
+  background-position: -480px -1056px;
+}
+
+.mcsprite-pufferfish_spawn_egg {
+  background-position: -512px -1056px;
+}
+
+.mcsprite-pumpkin {
+  background-position: -544px -1056px;
+}
+
+.mcsprite-pumpkin_pie {
+  background-position: -576px -1056px;
+}
+
+.mcsprite-pumpkin_seeds {
+  background-position: -608px -1056px;
+}
+
+.mcsprite-purple_banner {
+  background-position: -640px -1056px;
+}
+
+.mcsprite-purple_bed {
+  background-position: -672px -1056px;
+}
+
+.mcsprite-purple_candle {
+  background-position: -704px -1056px;
+}
+
+.mcsprite-purple_carpet {
+  background-position: -736px -1056px;
+}
+
+.mcsprite-purple_concrete {
+  background-position: -768px -1056px;
+}
+
+.mcsprite-purple_concrete_powder {
+  background-position: -800px -1056px;
+}
+
+.mcsprite-purple_dye {
+  background-position: -832px -1056px;
+}
+
+.mcsprite-purple_firework_star {
+  background-position: -864px -1056px;
+}
+
+.mcsprite-purple_glazed_terracotta {
+  background-position: -896px -1056px;
+}
+
+.mcsprite-purple_shield {
+  background-position: -928px -1056px;
+}
+
+.mcsprite-purple_shulker_box {
+  background-position: -960px -1056px;
+}
+
+.mcsprite-purple_stained_glass {
+  background-position: -992px -1056px;
+}
+
+.mcsprite-purple_stained_glass_pane {
+  background-position: -1024px -1056px;
+}
+
+.mcsprite-purple_terracotta {
+  background-position: -1056px -1056px;
+}
+
+.mcsprite-purple_tinted_glass {
+  background-position: -1088px -1056px;
+}
+
+.mcsprite-purple_tinted_glass_pane {
+  background-position: -1120px -1056px;
+}
+
+.mcsprite-purple_wood_planks {
+  background-position: -1152px -1056px;
+}
+
+.mcsprite-purple_wool {
+  background-position: -1184px -1056px;
+}
+
+.mcsprite-purpur_block {
+  background-position: -1216px -1056px;
+}
+
+.mcsprite-purpur_pillar {
+  background-position: -1248px -1056px;
+}
+
+.mcsprite-purpur_slab {
+  background-position: -1280px -1056px;
+}
+
+.mcsprite-purpur_stairs {
+  background-position: -1312px -1056px;
+}
+
+.mcsprite-quartz_bricks {
+  background-position: -1344px -1056px;
+}
+
+.mcsprite-quartz_pillar {
+  background-position: -1376px -1056px;
+}
+
+.mcsprite-quartz_slab {
+  background-position: -1408px -1056px;
+}
+
+.mcsprite-quartz_stairs {
+  background-position: -1440px -1056px;
+}
+
+.mcsprite-quartz_trim_chainmail_boots {
+  background-position: 0 -1088px;
+}
+
+.mcsprite-quartz_trim_chainmail_chestplate {
+  background-position: -32px -1088px;
+}
+
+.mcsprite-quartz_trim_chainmail_helmet {
+  background-position: -64px -1088px;
+}
+
+.mcsprite-quartz_trim_chainmail_leggings {
+  background-position: -96px -1088px;
+}
+
+.mcsprite-quartz_trim_diamond_boots {
+  background-position: -128px -1088px;
+}
+
+.mcsprite-quartz_trim_diamond_chestplate {
+  background-position: -160px -1088px;
+}
+
+.mcsprite-quartz_trim_diamond_helmet {
+  background-position: -192px -1088px;
+}
+
+.mcsprite-quartz_trim_diamond_leggings {
+  background-position: -224px -1088px;
+}
+
+.mcsprite-quartz_trim_golden_boots {
+  background-position: -256px -1088px;
+}
+
+.mcsprite-quartz_trim_golden_chestplate {
+  background-position: -288px -1088px;
+}
+
+.mcsprite-quartz_trim_golden_helmet {
+  background-position: -320px -1088px;
+}
+
+.mcsprite-quartz_trim_golden_leggings {
+  background-position: -352px -1088px;
+}
+
+.mcsprite-quartz_trim_iron_boots {
+  background-position: -384px -1088px;
+}
+
+.mcsprite-quartz_trim_iron_chestplate {
+  background-position: -416px -1088px;
+}
+
+.mcsprite-quartz_trim_iron_helmet {
+  background-position: -448px -1088px;
+}
+
+.mcsprite-quartz_trim_iron_leggings {
+  background-position: -480px -1088px;
+}
+
+.mcsprite-quartz_trim_leather_boots {
+  background-position: -512px -1088px;
+}
+
+.mcsprite-quartz_trim_leather_cap {
+  background-position: -544px -1088px;
+}
+
+.mcsprite-quartz_trim_leather_pants {
+  background-position: -576px -1088px;
+}
+
+.mcsprite-quartz_trim_leather_tunic {
+  background-position: -608px -1088px;
+}
+
+.mcsprite-quartz_trim_netherite_boots {
+  background-position: -640px -1088px;
+}
+
+.mcsprite-quartz_trim_netherite_chestplate {
+  background-position: -672px -1088px;
+}
+
+.mcsprite-quartz_trim_netherite_helmet {
+  background-position: -704px -1088px;
+}
+
+.mcsprite-quartz_trim_netherite_leggings {
+  background-position: -736px -1088px;
+}
+
+.mcsprite-quartz_trim_turtle_shell {
+  background-position: -768px -1088px;
+}
+
+.mcsprite-rabbit_hide {
+  background-position: -800px -1088px;
+}
+
+.mcsprite-rabbit_spawn_egg {
+  background-position: -832px -1088px;
+}
+
+.mcsprite-rabbit_stew {
+  background-position: -864px -1088px;
+}
+
+.mcsprite-rabbits_foot {
+  background-position: -896px -1088px;
+}
+
+.mcsprite-rail {
+  background-position: -928px -1088px;
+}
+
+.mcsprite-raiser_armor_trim {
+  background-position: -960px -1088px;
+}
+
+.mcsprite-ravager_spawn_egg {
+  background-position: -992px -1088px;
+}
+
+.mcsprite-raw_beef {
+  background-position: -1024px -1088px;
+}
+
+.mcsprite-raw_chicken {
+  background-position: -1056px -1088px;
+}
+
+.mcsprite-raw_cod {
+  background-position: -1088px -1088px;
+}
+
+.mcsprite-raw_copper {
+  background-position: -1120px -1088px;
+}
+
+.mcsprite-raw_fish {
+  background-position: -1152px -1088px;
+}
+
+.mcsprite-raw_gold {
+  background-position: -1184px -1088px;
+}
+
+.mcsprite-raw_iron {
+  background-position: -1216px -1088px;
+}
+
+.mcsprite-raw_mutton {
+  background-position: -1248px -1088px;
+}
+
+.mcsprite-raw_porkchop {
+  background-position: -1280px -1088px;
+}
+
+.mcsprite-raw_rabbit {
+  background-position: -1312px -1088px;
+}
+
+.mcsprite-raw_salmon {
+  background-position: -1344px -1088px;
+}
+
+.mcsprite-recipe_book {
+  background-position: -1376px -1088px;
+}
+
+.mcsprite-recovery_compass {
+  background-position: -1408px -1088px;
+}
+
+.mcsprite-red_banner {
+  background-position: -1440px -1088px;
+}
+
+.mcsprite-red_bed {
+  background-position: 0 -1120px;
+}
+
+.mcsprite-red_candle {
+  background-position: -32px -1120px;
+}
+
+.mcsprite-red_carpet {
+  background-position: -64px -1120px;
+}
+
+.mcsprite-red_concrete {
+  background-position: -96px -1120px;
+}
+
+.mcsprite-red_concrete_powder {
+  background-position: -128px -1120px;
+}
+
+.mcsprite-red_dye {
+  background-position: -160px -1120px;
+}
+
+.mcsprite-red_firework_star {
+  background-position: -192px -1120px;
+}
+
+.mcsprite-red_glazed_terracotta {
+  background-position: -224px -1120px;
+}
+
+.mcsprite-red_mushroom {
+  background-position: -256px -1120px;
+}
+
+.mcsprite-red_mushroom_block {
+  background-position: -288px -1120px;
+}
+
+.mcsprite-red_nether_brick_slab {
+  background-position: -320px -1120px;
+}
+
+.mcsprite-red_nether_brick_stairs {
+  background-position: -352px -1120px;
+}
+
+.mcsprite-red_nether_brick_wall {
+  background-position: -384px -1120px;
+}
+
+.mcsprite-red_nether_bricks {
+  background-position: -416px -1120px;
+}
+
+.mcsprite-red_sand {
+  background-position: -448px -1120px;
+}
+
+.mcsprite-red_sandstone {
+  background-position: -480px -1120px;
+}
+
+.mcsprite-red_sandstone_slab {
+  background-position: -512px -1120px;
+}
+
+.mcsprite-red_sandstone_stairs {
+  background-position: -544px -1120px;
+}
+
+.mcsprite-red_sandstone_wall {
+  background-position: -576px -1120px;
+}
+
+.mcsprite-red_shield {
+  background-position: -608px -1120px;
+}
+
+.mcsprite-red_shulker_box {
+  background-position: -640px -1120px;
+}
+
+.mcsprite-red_stained_glass {
+  background-position: -672px -1120px;
+}
+
+.mcsprite-red_stained_glass_pane {
+  background-position: -704px -1120px;
+}
+
+.mcsprite-red_terracotta {
+  background-position: -736px -1120px;
+}
+
+.mcsprite-red_tinted_glass {
+  background-position: -768px -1120px;
+}
+
+.mcsprite-red_tinted_glass_pane {
+  background-position: -800px -1120px;
+}
+
+.mcsprite-red_tulip {
+  background-position: -832px -1120px;
+}
+
+.mcsprite-red_wood_planks {
+  background-position: -864px -1120px;
+}
+
+.mcsprite-red_wool {
+  background-position: -896px -1120px;
+}
+
+.mcsprite-redstone {
+  background-position: -928px -1120px;
+}
+
+.mcsprite-redstone_comparator {
+  background-position: -960px -1120px;
+}
+
+.mcsprite-redstone_lamp {
+  background-position: -992px -1120px;
+}
+
+.mcsprite-redstone_lamp_post_flip {
+  background-position: -1024px -1120px;
+}
+
+.mcsprite-redstone_ore {
+  background-position: -1056px -1120px;
+}
+
+.mcsprite-redstone_repeater {
+  background-position: -1088px -1120px;
+}
+
+.mcsprite-redstone_torch {
+  background-position: -1120px -1120px;
+}
+
+.mcsprite-redstone_trim_chainmail_boots {
+  background-position: -1152px -1120px;
+}
+
+.mcsprite-redstone_trim_chainmail_chestplate {
+  background-position: -1184px -1120px;
+}
+
+.mcsprite-redstone_trim_chainmail_helmet {
+  background-position: -1216px -1120px;
+}
+
+.mcsprite-redstone_trim_chainmail_leggings {
+  background-position: -1248px -1120px;
+}
+
+.mcsprite-redstone_trim_diamond_boots {
+  background-position: -1280px -1120px;
+}
+
+.mcsprite-redstone_trim_diamond_chestplate {
+  background-position: -1312px -1120px;
+}
+
+.mcsprite-redstone_trim_diamond_helmet {
+  background-position: -1344px -1120px;
+}
+
+.mcsprite-redstone_trim_diamond_leggings {
+  background-position: -1376px -1120px;
+}
+
+.mcsprite-redstone_trim_golden_boots {
+  background-position: -1408px -1120px;
+}
+
+.mcsprite-redstone_trim_golden_chestplate {
+  background-position: -1440px -1120px;
+}
+
+.mcsprite-redstone_trim_golden_helmet {
+  background-position: 0 -1152px;
+}
+
+.mcsprite-redstone_trim_golden_leggings {
+  background-position: -32px -1152px;
+}
+
+.mcsprite-redstone_trim_iron_boots {
+  background-position: -64px -1152px;
+}
+
+.mcsprite-redstone_trim_iron_chestplate {
+  background-position: -96px -1152px;
+}
+
+.mcsprite-redstone_trim_iron_helmet {
+  background-position: -128px -1152px;
+}
+
+.mcsprite-redstone_trim_iron_leggings {
+  background-position: -160px -1152px;
+}
+
+.mcsprite-redstone_trim_leather_boots {
+  background-position: -192px -1152px;
+}
+
+.mcsprite-redstone_trim_leather_cap {
+  background-position: -224px -1152px;
+}
+
+.mcsprite-redstone_trim_leather_pants {
+  background-position: -256px -1152px;
+}
+
+.mcsprite-redstone_trim_leather_tunic {
+  background-position: -288px -1152px;
+}
+
+.mcsprite-redstone_trim_netherite_boots {
+  background-position: -320px -1152px;
+}
+
+.mcsprite-redstone_trim_netherite_chestplate {
+  background-position: -352px -1152px;
+}
+
+.mcsprite-redstone_trim_netherite_helmet {
+  background-position: -384px -1152px;
+}
+
+.mcsprite-redstone_trim_netherite_leggings {
+  background-position: -416px -1152px;
+}
+
+.mcsprite-redstone_trim_turtle_shell {
+  background-position: -448px -1152px;
+}
+
+.mcsprite-redstone_wire {
+  background-position: -480px -1152px;
+}
+
+.mcsprite-reinforced_deepslate {
+  background-position: -512px -1152px;
+}
+
+.mcsprite-repeating_command_block {
+  background-position: -544px -1152px;
+}
+
+.mcsprite-respawn_anchor {
+  background-position: -576px -1152px;
+}
+
+.mcsprite-rib_armor_trim {
+  background-position: -608px -1152px;
+}
+
+.mcsprite-rooted_dirt {
+  background-position: -640px -1152px;
+}
+
+.mcsprite-rose {
+  background-position: -672px -1152px;
+}
+
+.mcsprite-rose_bush {
+  background-position: -704px -1152px;
+}
+
+.mcsprite-rose_red {
+  background-position: -736px -1152px;
+}
+
+.mcsprite-rotten_flesh {
+  background-position: -768px -1152px;
+}
+
+.mcsprite-saddle {
+  background-position: -800px -1152px;
+}
+
+.mcsprite-salmon_spawn_egg {
+  background-position: -832px -1152px;
+}
+
+.mcsprite-sand {
+  background-position: -864px -1152px;
+}
+
+.mcsprite-sandstone {
+  background-position: -896px -1152px;
+}
+
+.mcsprite-sandstone_slab {
+  background-position: -928px -1152px;
+}
+
+.mcsprite-sandstone_stairs {
+  background-position: -960px -1152px;
+}
+
+.mcsprite-sandstone_stairs_left {
+  background-position: -992px -1152px;
+}
+
+.mcsprite-sandstone_wall {
+  background-position: -1024px -1152px;
+}
+
+.mcsprite-scaffolding {
+  background-position: -1056px -1152px;
+}
+
+.mcsprite-sculk {
+  background-position: -1088px -1152px;
+}
+
+.mcsprite-sculk_catalyst {
+  background-position: -1120px -1152px;
+}
+
+.mcsprite-sculk_sensor {
+  background-position: -1152px -1152px;
+}
+
+.mcsprite-sculk_shrieker {
+  background-position: -1184px -1152px;
+}
+
+.mcsprite-sculk_vein {
+  background-position: -1216px -1152px;
+}
+
+.mcsprite-scute {
+  background-position: -1248px -1152px;
+}
+
+.mcsprite-sea_lantern {
+  background-position: -1280px -1152px;
+}
+
+.mcsprite-sea_pickle {
+  background-position: -1312px -1152px;
+}
+
+.mcsprite-seagrass {
+  background-position: -1344px -1152px;
+}
+
+.mcsprite-seamless_stone_slab {
+  background-position: -1376px -1152px;
+}
+
+.mcsprite-sentry_armor_trim {
+  background-position: -1408px -1152px;
+}
+
+.mcsprite-shaper_armor_trim {
+  background-position: -1440px -1152px;
+}
+
+.mcsprite-sheaf_pottery_sherd {
+  background-position: 0 -1184px;
+}
+
+.mcsprite-shears {
+  background-position: -32px -1184px;
+}
+
+.mcsprite-sheep_spawn_egg {
+  background-position: -64px -1184px;
+}
+
+.mcsprite-shelter_pottery_sherd {
+  background-position: -96px -1184px;
+}
+
+.mcsprite-shield {
+  background-position: -128px -1184px;
+}
+
+.mcsprite-short_grass {
+  background-position: -160px -1184px;
+}
+
+.mcsprite-shroomlight {
+  background-position: -192px -1184px;
+}
+
+.mcsprite-shrub_lce {
+  background-position: -224px -1184px;
+}
+
+.mcsprite-shulker_box {
+  background-position: -256px -1184px;
+}
+
+.mcsprite-shulker_shell {
+  background-position: -288px -1184px;
+}
+
+.mcsprite-shulker_spawn_egg {
+  background-position: -320px -1184px;
+}
+
+.mcsprite-silence_armor_trim {
+  background-position: -352px -1184px;
+}
+
+.mcsprite-silverfish_spawn_egg {
+  background-position: -384px -1184px;
+}
+
+.mcsprite-skeleton_horse_spawn_egg {
+  background-position: -416px -1184px;
+}
+
+.mcsprite-skeleton_skull {
+  background-position: -448px -1184px;
+}
+
+.mcsprite-skeleton_spawn_egg {
+  background-position: -480px -1184px;
+}
+
+.mcsprite-skull_pottery_sherd {
+  background-position: -512px -1184px;
+}
+
+.mcsprite-slime_block {
+  background-position: -544px -1184px;
+}
+
+.mcsprite-slime_spawn_egg {
+  background-position: -576px -1184px;
+}
+
+.mcsprite-slimeball {
+  background-position: -608px -1184px;
+}
+
+.mcsprite-small_amethyst_bud {
+  background-position: -640px -1184px;
+}
+
+.mcsprite-small_dripleaf {
+  background-position: -672px -1184px;
+}
+
+.mcsprite-smithing_table {
+  background-position: -704px -1184px;
+}
+
+.mcsprite-smoker {
+  background-position: -736px -1184px;
+}
+
+.mcsprite-smooth_basalt {
+  background-position: -768px -1184px;
+}
+
+.mcsprite-smooth_quartz {
+  background-position: -800px -1184px;
+}
+
+.mcsprite-smooth_quartz_slab {
+  background-position: -832px -1184px;
+}
+
+.mcsprite-smooth_quartz_stairs {
+  background-position: -864px -1184px;
+}
+
+.mcsprite-smooth_red_sandstone {
+  background-position: -896px -1184px;
+}
+
+.mcsprite-smooth_red_sandstone_slab {
+  background-position: -928px -1184px;
+}
+
+.mcsprite-smooth_red_sandstone_stairs {
+  background-position: -960px -1184px;
+}
+
+.mcsprite-smooth_sandstone {
+  background-position: -992px -1184px;
+}
+
+.mcsprite-smooth_sandstone_slab {
+  background-position: -1024px -1184px;
+}
+
+.mcsprite-smooth_sandstone_stairs {
+  background-position: -1056px -1184px;
+}
+
+.mcsprite-smooth_stone {
+  background-position: -1088px -1184px;
+}
+
+.mcsprite-smooth_stone_slab {
+  background-position: -1120px -1184px;
+}
+
+.mcsprite-sniffer_egg {
+  background-position: -1152px -1184px;
+}
+
+.mcsprite-sniffer_spawn_egg {
+  background-position: -1184px -1184px;
+}
+
+.mcsprite-snort_pottery_sherd {
+  background-position: -1216px -1184px;
+}
+
+.mcsprite-snout_armor_trim {
+  background-position: -1248px -1184px;
+}
+
+.mcsprite-snow {
+  background-position: -1280px -1184px;
+}
+
+.mcsprite-snow_block {
+  background-position: -1312px -1184px;
+}
+
+.mcsprite-snow_golem_spawn_egg {
+  background-position: -1344px -1184px;
+}
+
+.mcsprite-snowball {
+  background-position: -1376px -1184px;
+}
+
+.mcsprite-soul_campfire {
+  background-position: -1408px -1184px;
+}
+
+.mcsprite-soul_fire {
+  background-position: -1440px -1184px;
+}
+
+.mcsprite-soul_lantern {
+  background-position: 0 -1216px;
+}
+
+.mcsprite-soul_sand {
+  background-position: -32px -1216px;
+}
+
+.mcsprite-soul_soil {
+  background-position: -64px -1216px;
+}
+
+.mcsprite-soul_torch {
+  background-position: -96px -1216px;
+}
+
+.mcsprite-spawn_cat {
+  background-position: -128px -1216px;
+}
+
+.mcsprite-spawn_npc {
+  background-position: -160px -1216px;
+}
+
+.mcsprite-spawn_panda {
+  background-position: -192px -1216px;
+}
+
+.mcsprite-spawn_wandering_trader {
+  background-position: -224px -1216px;
+}
+
+.mcsprite-spawner {
+  background-position: -256px -1216px;
+}
+
+.mcsprite-spectral_arrow {
+  background-position: -288px -1216px;
+}
+
+.mcsprite-spider_eye {
+  background-position: -320px -1216px;
+}
+
+.mcsprite-spider_spawn_egg {
+  background-position: -352px -1216px;
+}
+
+.mcsprite-spire_armor_trim {
+  background-position: -384px -1216px;
+}
+
+.mcsprite-splash_bottle_of_mob {
+  background-position: -416px -1216px;
+}
+
+.mcsprite-splash_potion_of_decay {
+  background-position: -448px -1216px;
+}
+
+.mcsprite-splash_potion_of_fire_resistance {
+  background-position: -480px -1216px;
+}
+
+.mcsprite-splash_potion_of_harming {
+  background-position: -512px -1216px;
+}
+
+.mcsprite-splash_potion_of_healing {
+  background-position: -544px -1216px;
+}
+
+.mcsprite-splash_potion_of_invisibility {
+  background-position: -576px -1216px;
+}
+
+.mcsprite-splash_potion_of_leaping {
+  background-position: -608px -1216px;
+}
+
+.mcsprite-splash_potion_of_levitation {
+  background-position: -640px -1216px;
+}
+
+.mcsprite-splash_potion_of_luck {
+  background-position: -672px -1216px;
+}
+
+.mcsprite-splash_potion_of_night_vision {
+  background-position: -704px -1216px;
+}
+
+.mcsprite-splash_potion_of_poison {
+  background-position: -736px -1216px;
+}
+
+.mcsprite-splash_potion_of_regeneration {
+  background-position: -768px -1216px;
+}
+
+.mcsprite-splash_potion_of_slow_falling {
+  background-position: -800px -1216px;
+}
+
+.mcsprite-splash_potion_of_slowness {
+  background-position: -832px -1216px;
+}
+
+.mcsprite-splash_potion_of_strength {
+  background-position: -864px -1216px;
+}
+
+.mcsprite-splash_potion_of_swiftness {
+  background-position: -896px -1216px;
+}
+
+.mcsprite-splash_potion_of_the_turtle_master {
+  background-position: -928px -1216px;
+}
+
+.mcsprite-splash_potion_of_water_breathing {
+  background-position: -960px -1216px;
+}
+
+.mcsprite-splash_potion_of_weakness {
+  background-position: -992px -1216px;
+}
+
+.mcsprite-splash_water_bottle {
+  background-position: -1024px -1216px;
+}
+
+.mcsprite-sponge {
+  background-position: -1056px -1216px;
+}
+
+.mcsprite-spore_blossom {
+  background-position: -1088px -1216px;
+}
+
+.mcsprite-spruce_boat {
+  background-position: -1120px -1216px;
+}
+
+.mcsprite-spruce_boat_with_chest {
+  background-position: -1152px -1216px;
+}
+
+.mcsprite-spruce_button {
+  background-position: -1184px -1216px;
+}
+
+.mcsprite-spruce_door {
+  background-position: -1216px -1216px;
+}
+
+.mcsprite-spruce_fence {
+  background-position: -1248px -1216px;
+}
+
+.mcsprite-spruce_fence_gate {
+  background-position: -1280px -1216px;
+}
+
+.mcsprite-spruce_hanging_sign {
+  background-position: -1312px -1216px;
+}
+
+.mcsprite-spruce_leaves {
+  background-position: -1344px -1216px;
+}
+
+.mcsprite-spruce_log {
+  background-position: -1376px -1216px;
+}
+
+.mcsprite-spruce_planks {
+  background-position: -1408px -1216px;
+}
+
+.mcsprite-spruce_pressure_plate {
+  background-position: -1440px -1216px;
+}
+
+.mcsprite-spruce_sapling {
+  background-position: 0 -1248px;
+}
+
+.mcsprite-spruce_sign {
+  background-position: -32px -1248px;
+}
+
+.mcsprite-spruce_slab {
+  background-position: -64px -1248px;
+}
+
+.mcsprite-spruce_stairs {
+  background-position: -96px -1248px;
+}
+
+.mcsprite-spruce_stairs_left {
+  background-position: -128px -1248px;
+}
+
+.mcsprite-spruce_trapdoor {
+  background-position: -160px -1248px;
+}
+
+.mcsprite-spruce_wood {
+  background-position: -192px -1248px;
+}
+
+.mcsprite-spyglass {
+  background-position: -224px -1248px;
+}
+
+.mcsprite-squid_spawn_egg {
+  background-position: -256px -1248px;
+}
+
+.mcsprite-stick {
+  background-position: -288px -1248px;
+}
+
+.mcsprite-sticky_piston {
+  background-position: -320px -1248px;
+}
+
+.mcsprite-stone {
+  background-position: -352px -1248px;
+}
+
+.mcsprite-stone_axe {
+  background-position: -384px -1248px;
+}
+
+.mcsprite-stone_brick_slab {
+  background-position: -416px -1248px;
+}
+
+.mcsprite-stone_brick_stairs {
+  background-position: -448px -1248px;
+}
+
+.mcsprite-stone_brick_stairs_left {
+  background-position: -480px -1248px;
+}
+
+.mcsprite-stone_brick_wall {
+  background-position: -512px -1248px;
+}
+
+.mcsprite-stone_bricks {
+  background-position: -544px -1248px;
+}
+
+.mcsprite-stone_button {
+  background-position: -576px -1248px;
+}
+
+.mcsprite-stone_hoe {
+  background-position: -608px -1248px;
+}
+
+.mcsprite-stone_pickaxe {
+  background-position: -640px -1248px;
+}
+
+.mcsprite-stone_pressure_plate {
+  background-position: -672px -1248px;
+}
+
+.mcsprite-stone_shovel {
+  background-position: -704px -1248px;
+}
+
+.mcsprite-stone_slab {
+  background-position: -736px -1248px;
+}
+
+.mcsprite-stone_stairs {
+  background-position: -768px -1248px;
+}
+
+.mcsprite-stone_sword {
+  background-position: -800px -1248px;
+}
+
+.mcsprite-stonecutter {
+  background-position: -832px -1248px;
+}
+
+.mcsprite-story_mode_command_block {
+  background-position: -864px -1248px;
+}
+
+.mcsprite-stray_spawn_egg {
+  background-position: -896px -1248px;
+}
+
+.mcsprite-strider_spawn_egg {
+  background-position: -928px -1248px;
+}
+
+.mcsprite-string {
+  background-position: -960px -1248px;
+}
+
+.mcsprite-stripped_acacia_log {
+  background-position: -992px -1248px;
+}
+
+.mcsprite-stripped_acacia_wood {
+  background-position: -1024px -1248px;
+}
+
+.mcsprite-stripped_birch_log {
+  background-position: -1056px -1248px;
+}
+
+.mcsprite-stripped_birch_wood {
+  background-position: -1088px -1248px;
+}
+
+.mcsprite-stripped_cherry_log {
+  background-position: -1120px -1248px;
+}
+
+.mcsprite-stripped_cherry_wood {
+  background-position: -1152px -1248px;
+}
+
+.mcsprite-stripped_crimson_hyphae {
+  background-position: -1184px -1248px;
+}
+
+.mcsprite-stripped_crimson_stem {
+  background-position: -1216px -1248px;
+}
+
+.mcsprite-stripped_dark_oak_log {
+  background-position: -1248px -1248px;
+}
+
+.mcsprite-stripped_dark_oak_wood {
+  background-position: -1280px -1248px;
+}
+
+.mcsprite-stripped_jungle_log {
+  background-position: -1312px -1248px;
+}
+
+.mcsprite-stripped_jungle_wood {
+  background-position: -1344px -1248px;
+}
+
+.mcsprite-stripped_mangrove_log {
+  background-position: -1376px -1248px;
+}
+
+.mcsprite-stripped_mangrove_wood {
+  background-position: -1408px -1248px;
+}
+
+.mcsprite-stripped_oak_log {
+  background-position: -1440px -1248px;
+}
+
+.mcsprite-stripped_oak_wood {
+  background-position: 0 -1280px;
+}
+
+.mcsprite-stripped_spruce_log {
+  background-position: -32px -1280px;
+}
+
+.mcsprite-stripped_spruce_wood {
+  background-position: -64px -1280px;
+}
+
+.mcsprite-stripped_warped_hyphae {
+  background-position: -96px -1280px;
+}
+
+.mcsprite-stripped_warped_stem {
+  background-position: -128px -1280px;
+}
+
+.mcsprite-studded_chestplate {
+  background-position: -160px -1280px;
+}
+
+.mcsprite-studded_helmet {
+  background-position: -192px -1280px;
+}
+
+.mcsprite-studded_leggings {
+  background-position: -224px -1280px;
+}
+
+.mcsprite-sugar {
+  background-position: -256px -1280px;
+}
+
+.mcsprite-sugar_cane {
+  background-position: -288px -1280px;
+}
+
+.mcsprite-sunflower {
+  background-position: -320px -1280px;
+}
+
+.mcsprite-suspicious_gravel {
+  background-position: -352px -1280px;
+}
+
+.mcsprite-suspicious_sand {
+  background-position: -384px -1280px;
+}
+
+.mcsprite-suspicious_stew {
+  background-position: -416px -1280px;
+}
+
+.mcsprite-swaggiest_stairs_ever {
+  background-position: -448px -1280px;
+}
+
+.mcsprite-sweet_berries {
+  background-position: -480px -1280px;
+}
+
+.mcsprite-tadpole_spawn_egg {
+  background-position: -512px -1280px;
+}
+
+.mcsprite-tall_grass {
+  background-position: -544px -1280px;
+}
+
+.mcsprite-target {
+  background-position: -576px -1280px;
+}
+
+.mcsprite-terracotta {
+  background-position: -608px -1280px;
+}
+
+.mcsprite-tide_armor_trim {
+  background-position: -640px -1280px;
+}
+
+.mcsprite-tinted_glass {
+  background-position: -672px -1280px;
+}
+
+.mcsprite-tnt {
+  background-position: -704px -1280px;
+}
+
+.mcsprite-top_snow {
+  background-position: -736px -1280px;
+}
+
+.mcsprite-torch {
+  background-position: -768px -1280px;
+}
+
+.mcsprite-torch_burnt_out {
+  background-position: -800px -1280px;
+}
+
+.mcsprite-torchflower {
+  background-position: -832px -1280px;
+}
+
+.mcsprite-torchflower_seeds {
+  background-position: -864px -1280px;
+}
+
+.mcsprite-totem_of_undying {
+  background-position: -896px -1280px;
+}
+
+.mcsprite-trader_llama_spawn_egg {
+  background-position: -928px -1280px;
+}
+
+.mcsprite-trapped_chest {
+  background-position: -960px -1280px;
+}
+
+.mcsprite-trial_spawner {
+  background-position: -992px -1280px;
+}
+
+.mcsprite-trident {
+  background-position: -1024px -1280px;
+}
+
+.mcsprite-tripwire_hook {
+  background-position: -1056px -1280px;
+}
+
+.mcsprite-tropical_fish {
+  background-position: -1088px -1280px;
+}
+
+.mcsprite-tropical_fish_spawn_egg {
+  background-position: -1120px -1280px;
+}
+
+.mcsprite-tube_coral {
+  background-position: -1152px -1280px;
+}
+
+.mcsprite-tube_coral_block {
+  background-position: -1184px -1280px;
+}
+
+.mcsprite-tube_coral_fan {
+  background-position: -1216px -1280px;
+}
+
+.mcsprite-tuff {
+  background-position: -1248px -1280px;
+}
+
+.mcsprite-tuff_brick_slab {
+  background-position: -1280px -1280px;
+}
+
+.mcsprite-tuff_brick_stairs {
+  background-position: -1312px -1280px;
+}
+
+.mcsprite-tuff_brick_wall {
+  background-position: -1344px -1280px;
+}
+
+.mcsprite-tuff_bricks {
+  background-position: -1376px -1280px;
+}
+
+.mcsprite-tuff_slab {
+  background-position: -1408px -1280px;
+}
+
+.mcsprite-tuff_stairs {
+  background-position: -1440px -1280px;
+}
+
+.mcsprite-tuff_wall {
+  background-position: 0 -1312px;
+}
+
+.mcsprite-turtle_egg {
+  background-position: -32px -1312px;
+}
+
+.mcsprite-turtle_shell {
+  background-position: -64px -1312px;
+}
+
+.mcsprite-turtle_spawn_egg {
+  background-position: -96px -1312px;
+}
+
+.mcsprite-twisting_vines {
+  background-position: -128px -1312px;
+}
+
+.mcsprite-uncraftable_lingering_potion {
+  background-position: -160px -1312px;
+}
+
+.mcsprite-uncraftable_potion {
+  background-position: -192px -1312px;
+}
+
+.mcsprite-uncraftable_splash_potion {
+  background-position: -224px -1312px;
+}
+
+.mcsprite-uncraftable_tipped_arrow {
+  background-position: -256px -1312px;
+}
+
+.mcsprite-underwater_tnt {
+  background-position: -288px -1312px;
+}
+
+.mcsprite-verdant_froglight {
+  background-position: -320px -1312px;
+}
+
+.mcsprite-vex_armor_trim {
+  background-position: -352px -1312px;
+}
+
+.mcsprite-vex_spawn_egg {
+  background-position: -384px -1312px;
+}
+
+.mcsprite-villager_spawn_egg {
+  background-position: -416px -1312px;
+}
+
+.mcsprite-vindicator_spawn_egg {
+  background-position: -448px -1312px;
+}
+
+.mcsprite-vines {
+  background-position: -480px -1312px;
+}
+
+.mcsprite-wandering_trader_spawn_egg {
+  background-position: -512px -1312px;
+}
+
+.mcsprite-ward_armor_trim {
+  background-position: -544px -1312px;
+}
+
+.mcsprite-warden_spawn_egg {
+  background-position: -576px -1312px;
+}
+
+.mcsprite-warped_button {
+  background-position: -608px -1312px;
+}
+
+.mcsprite-warped_door {
+  background-position: -640px -1312px;
+}
+
+.mcsprite-warped_fence {
+  background-position: -672px -1312px;
+}
+
+.mcsprite-warped_fence_gate {
+  background-position: -704px -1312px;
+}
+
+.mcsprite-warped_fungus {
+  background-position: -736px -1312px;
+}
+
+.mcsprite-warped_fungus_on_a_stick {
+  background-position: -768px -1312px;
+}
+
+.mcsprite-warped_hanging_sign {
+  background-position: -800px -1312px;
+}
+
+.mcsprite-warped_hyphae {
+  background-position: -832px -1312px;
+}
+
+.mcsprite-warped_nylium {
+  background-position: -864px -1312px;
+}
+
+.mcsprite-warped_planks {
+  background-position: -896px -1312px;
+}
+
+.mcsprite-warped_pressure_plate {
+  background-position: -928px -1312px;
+}
+
+.mcsprite-warped_roots {
+  background-position: -960px -1312px;
+}
+
+.mcsprite-warped_sign {
+  background-position: -992px -1312px;
+}
+
+.mcsprite-warped_slab {
+  background-position: -1024px -1312px;
+}
+
+.mcsprite-warped_stairs {
+  background-position: -1056px -1312px;
+}
+
+.mcsprite-warped_stem {
+  background-position: -1088px -1312px;
+}
+
+.mcsprite-warped_trapdoor {
+  background-position: -1120px -1312px;
+}
+
+.mcsprite-warped_wart_block {
+  background-position: -1152px -1312px;
+}
+
+.mcsprite-water_block {
+  background-position: -1184px -1312px;
+}
+
+.mcsprite-water_bottle {
+  background-position: -1216px -1312px;
+}
+
+.mcsprite-water_bucket {
+  background-position: -1248px -1312px;
+}
+
+.mcsprite-wax_block {
+  background-position: -1280px -1312px;
+}
+
+.mcsprite-wayfinder_armor_trim {
+  background-position: -1312px -1312px;
+}
+
+.mcsprite-weathered_chiseled_copper {
+  background-position: -1344px -1312px;
+}
+
+.mcsprite-weathered_copper {
+  background-position: -1376px -1312px;
+}
+
+.mcsprite-weathered_copper_bulb {
+  background-position: -1408px -1312px;
+}
+
+.mcsprite-weathered_copper_door {
+  background-position: -1440px -1312px;
+}
+
+.mcsprite-weathered_copper_grate {
+  background-position: 0 -1344px;
+}
+
+.mcsprite-weathered_copper_trapdoor {
+  background-position: -32px -1344px;
+}
+
+.mcsprite-weathered_cut_copper {
+  background-position: -64px -1344px;
+}
+
+.mcsprite-weathered_cut_copper_slab {
+  background-position: -96px -1344px;
+}
+
+.mcsprite-weathered_cut_copper_stairs {
+  background-position: -128px -1344px;
+}
+
+.mcsprite-weeping_vines {
+  background-position: -160px -1344px;
+}
+
+.mcsprite-wet_sponge {
+  background-position: -192px -1344px;
+}
+
+.mcsprite-wheat {
+  background-position: -224px -1344px;
+}
+
+.mcsprite-wheat_seeds {
+  background-position: -256px -1344px;
+}
+
+.mcsprite-white_banner {
+  background-position: -288px -1344px;
+}
+
+.mcsprite-white_bed {
+  background-position: -320px -1344px;
+}
+
+.mcsprite-white_candle {
+  background-position: -352px -1344px;
+}
+
+.mcsprite-white_carpet {
+  background-position: -384px -1344px;
+}
+
+.mcsprite-white_concrete {
+  background-position: -416px -1344px;
+}
+
+.mcsprite-white_concrete_powder {
+  background-position: -448px -1344px;
+}
+
+.mcsprite-white_dye {
+  background-position: -480px -1344px;
+}
+
+.mcsprite-white_firework_star {
+  background-position: -512px -1344px;
+}
+
+.mcsprite-white_glazed_terracotta {
+  background-position: -544px -1344px;
+}
+
+.mcsprite-white_shield {
+  background-position: -576px -1344px;
+}
+
+.mcsprite-white_shulker_box {
+  background-position: -608px -1344px;
+}
+
+.mcsprite-white_stained_glass {
+  background-position: -640px -1344px;
+}
+
+.mcsprite-white_stained_glass_pane {
+  background-position: -672px -1344px;
+}
+
+.mcsprite-white_terracotta {
+  background-position: -704px -1344px;
+}
+
+.mcsprite-white_tinted_glass {
+  background-position: -736px -1344px;
+}
+
+.mcsprite-white_tinted_glass_pane {
+  background-position: -768px -1344px;
+}
+
+.mcsprite-white_tulip {
+  background-position: -800px -1344px;
+}
+
+.mcsprite-white_wood_planks {
+  background-position: -832px -1344px;
+}
+
+.mcsprite-white_wool {
+  background-position: -864px -1344px;
+}
+
+.mcsprite-wild_armor_trim {
+  background-position: -896px -1344px;
+}
+
+.mcsprite-witch_spawn_egg {
+  background-position: -928px -1344px;
+}
+
+.mcsprite-wither_rose {
+  background-position: -960px -1344px;
+}
+
+.mcsprite-wither_skeleton_skull {
+  background-position: -992px -1344px;
+}
+
+.mcsprite-wither_skeleton_spawn_egg {
+  background-position: -1024px -1344px;
+}
+
+.mcsprite-wither_spawn_egg {
+  background-position: -1056px -1344px;
+}
+
+.mcsprite-wolf_armor {
+  background-position: -1088px -1344px;
+}
+
+.mcsprite-wolf_spawn_egg {
+  background-position: -1120px -1344px;
+}
+
+.mcsprite-wooden_axe {
+  background-position: -1152px -1344px;
+}
+
+.mcsprite-wooden_hoe {
+  background-position: -1184px -1344px;
+}
+
+.mcsprite-wooden_pickaxe {
+  background-position: -1216px -1344px;
+}
+
+.mcsprite-wooden_shovel {
+  background-position: -1248px -1344px;
+}
+
+.mcsprite-wooden_sword {
+  background-position: -1280px -1344px;
+}
+
+.mcsprite-woodland_explorer_map {
+  background-position: -1312px -1344px;
+}
+
+.mcsprite-written_book {
+  background-position: -1344px -1344px;
+}
+
+.mcsprite-yellow_banner {
+  background-position: -1376px -1344px;
+}
+
+.mcsprite-yellow_bed {
+  background-position: -1408px -1344px;
+}
+
+.mcsprite-yellow_candle {
+  background-position: -1440px -1344px;
+}
+
+.mcsprite-yellow_carpet {
+  background-position: 0 -1376px;
+}
+
+.mcsprite-yellow_concrete {
+  background-position: -32px -1376px;
+}
+
+.mcsprite-yellow_concrete_powder {
+  background-position: -64px -1376px;
+}
+
+.mcsprite-yellow_dye {
+  background-position: -96px -1376px;
+}
+
+.mcsprite-yellow_firework_star {
+  background-position: -128px -1376px;
+}
+
+.mcsprite-yellow_glazed_terracotta {
+  background-position: -160px -1376px;
+}
+
+.mcsprite-yellow_shield {
+  background-position: -192px -1376px;
+}
+
+.mcsprite-yellow_shulker_box {
+  background-position: -224px -1376px;
+}
+
+.mcsprite-yellow_stained_glass {
+  background-position: -256px -1376px;
+}
+
+.mcsprite-yellow_stained_glass_pane {
+  background-position: -288px -1376px;
+}
+
+.mcsprite-yellow_terracotta {
+  background-position: -320px -1376px;
+}
+
+.mcsprite-yellow_tinted_glass {
+  background-position: -352px -1376px;
+}
+
+.mcsprite-yellow_tinted_glass_pane {
+  background-position: -384px -1376px;
+}
+
+.mcsprite-yellow_wood_planks {
+  background-position: -416px -1376px;
+}
+
+.mcsprite-yellow_wool {
+  background-position: -448px -1376px;
+}
+
+.mcsprite-zoglin_spawn_egg {
+  background-position: -480px -1376px;
+}
+
+.mcsprite-zombie_head {
+  background-position: -512px -1376px;
+}
+
+.mcsprite-zombie_horse_spawn_egg {
+  background-position: -544px -1376px;
+}
+
+.mcsprite-zombie_spawn_egg {
+  background-position: -576px -1376px;
+}
+
+.mcsprite-zombie_villager_spawn_egg {
+  background-position: -608px -1376px;
+}
+
+.mcsprite-zombified_piglin_spawn_egg {
+  background-position: -640px -1376px;
+}

@@ -1,0 +1,36 @@
+/* Global smooth transition for interactable elements */
+a, button, [class*="btn"], [class*="card"], [class*="item"], nav ul li, .news-feed-item, .market-row, .leaderboard-row {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+/* Navigation links hover glow */
+nav a:hover, header a:hover {
+    color: #FF5D02 !important;
+    text-shadow: 0 0 10px rgba(255, 93, 2, 0.6) !important;
+    transform: translateY(-2px);
+}
+
+/* General links hover */
+a:hover {
+    filter: brightness(1.2);
+}
+
+/* Buttons hover popping effect */
+button:hover, [class*="btn"]:hover {
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 8px 20px rgba(255, 93, 2, 0.4) !important;
+    filter: brightness(1.1) !important;
+}
+
+/* Card and item containers float effect */
+[class*="card"]:hover, [class*="box"]:hover, .post:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6), 0 0 15px rgba(255, 93, 2, 0.2) !important;
+    border-color: rgba(255, 93, 2, 0.4) !important;
+}
+
+/* Interactive list rows (Leaderboards/Market) */
+tr:hover, .row:hover {
+    background-color: rgba(255, 93, 2, 0.1) !important;
+    transform: scale(1.01);
+}
